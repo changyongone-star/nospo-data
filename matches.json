@@ -16,6 +16,22 @@
   ]
  },
  {
+  "matchId": "m-76d4601246",
+  "leagueId": "laliga",
+  "date": "2026-11-29",
+  "league": "라리가 14R",
+  "teamA": "laliga:AT. 마드리드",
+  "teamB": "laliga:엘체",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "r1MaXVzjJ2g"
+   }
+  ]
+ },
+ {
   "matchId": "m-b2c59d7a38",
   "leagueId": "epl",
   "date": "2026-11-28",

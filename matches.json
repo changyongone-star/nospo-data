@@ -32,6 +32,22 @@
   ]
  },
  {
+  "matchId": "m-0c7b47d416",
+  "leagueId": "laliga",
+  "date": "2026-11-29",
+  "league": "라리가 14R",
+  "teamA": "laliga:레알 마드리드",
+  "teamB": "laliga:알라베스",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "h331nwrfbAI"
+   }
+  ]
+ },
+ {
   "matchId": "m-b2c59d7a38",
   "leagueId": "epl",
   "date": "2026-11-28",

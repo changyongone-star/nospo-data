@@ -4181,5 +4181,18 @@
   "event": "K리그1",
   "quality": 2,
   "emb": true
+ },
+ {
+  "id": "twOMcH49P-M",
+  "published": "2026-11-28T21:00:00+00:00",
+  "leagueId": "epl",
+  "a": "epl:맨유",
+  "b": "epl:브렌트포드",
+  "unit": "single",
+  "n": null,
+  "stage": "12R",
+  "event": "프리미어리그",
+  "quality": 1,
+  "emb": true
  }
 ]

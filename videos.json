@@ -4382,5 +4382,47 @@
   "event": "프리미어리그",
   "quality": 1,
   "emb": true
+ },
+ {
+  "id": "jdUuaAwqGsU",
+  "published": "2026-11-29T23:43:12+00:00",
+  "leagueId": "nba",
+  "a": "nba-lal",
+  "b": "nba-mem",
+  "unit": "single",
+  "n": null,
+  "stage": "",
+  "event": "NBA",
+  "dateStr": "2026/11/29",
+  "quality": 1,
+  "emb": false
+ },
+ {
+  "id": "jVzL9SO-Q7Q",
+  "published": "2026-11-29T23:39:45+00:00",
+  "leagueId": "nba",
+  "a": "nba-bos",
+  "b": "nba-sas",
+  "unit": "single",
+  "n": null,
+  "stage": "",
+  "event": "NBA",
+  "dateStr": "2026/11/29",
+  "quality": 1,
+  "emb": false
+ },
+ {
+  "id": "7zlyFX_dCow",
+  "published": "2026-11-29T23:37:26+00:00",
+  "leagueId": "nba",
+  "a": "nba-mia",
+  "b": "nba-cle",
+  "unit": "single",
+  "n": null,
+  "stage": "",
+  "event": "NBA",
+  "dateStr": "2026/11/29",
+  "quality": 1,
+  "emb": false
  }
 ]

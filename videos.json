@@ -4343,5 +4343,18 @@
   "event": "프리미어리그",
   "quality": 1,
   "emb": true
+ },
+ {
+  "id": "_Wtg0Bm8GXw",
+  "published": "2026-11-29T20:00:07+00:00",
+  "leagueId": "epl",
+  "a": "epl:선덜랜드",
+  "b": "epl:토트넘",
+  "unit": "single",
+  "n": null,
+  "stage": "12R",
+  "event": "프리미어리그",
+  "quality": 1,
+  "emb": true
  }
 ]

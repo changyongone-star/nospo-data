@@ -16,6 +16,22 @@
   ]
  },
  {
+  "matchId": "m-8e2f2c77f2",
+  "leagueId": "epl",
+  "date": "2026-11-30",
+  "league": "프리미어리그 12R",
+  "teamA": "epl:선덜랜드",
+  "teamB": "epl:토트넘",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "_Wtg0Bm8GXw"
+   }
+  ]
+ },
+ {
   "matchId": "m-8167b88d06",
   "leagueId": "epl",
   "date": "2026-11-29",

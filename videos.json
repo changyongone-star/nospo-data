@@ -541,19 +541,6 @@
   "emb": true
  },
  {
-  "id": "H_aXpHDJvsk",
-  "published": "2026-10-30T18:00:39Z",
-  "leagueId": "kbl",
-  "a": "kbl-sono",
-  "b": "kbl-samsung",
-  "unit": "single",
-  "n": null,
-  "stage": "",
-  "event": "2026-27 KCC 프로농구",
-  "dateStr": "10/30",
-  "emb": true
- },
- {
   "id": "U1F1ZSWGiwk",
   "published": "2026-11-07T22:00:30Z",
   "leagueId": "epl",
@@ -4342,6 +4329,19 @@
   "stage": "37R",
   "event": "K리그1",
   "quality": 2,
+  "emb": true
+ },
+ {
+  "id": "7VRK8N75Ax4",
+  "published": "2026-11-29T18:00:06+00:00",
+  "leagueId": "epl",
+  "a": "epl:에버턴",
+  "b": "epl:리버풀",
+  "unit": "single",
+  "n": null,
+  "stage": "12R",
+  "event": "프리미어리그",
+  "quality": 1,
   "emb": true
  }
 ]

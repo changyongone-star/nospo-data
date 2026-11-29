@@ -4356,5 +4356,18 @@
   "event": "프리미어리그",
   "quality": 1,
   "emb": true
+ },
+ {
+  "id": "3sW1pSUPIws",
+  "published": "2026-11-29T21:15:21+00:00",
+  "leagueId": "laliga",
+  "a": "laliga:데포르티보",
+  "b": "laliga:바르셀로나",
+  "unit": "single",
+  "n": null,
+  "stage": "14R",
+  "event": "라리가",
+  "quality": 1,
+  "emb": true
  }
 ]

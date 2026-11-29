@@ -48,6 +48,22 @@
   ]
  },
  {
+  "matchId": "m-9d65bc878b",
+  "leagueId": "epl",
+  "date": "2026-11-30",
+  "league": "프리미어리그 12R",
+  "teamA": "epl:맨시티",
+  "teamB": "epl:아스날",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "4Qo5bbMfJfM"
+   }
+  ]
+ },
+ {
   "matchId": "m-8167b88d06",
   "leagueId": "epl",
   "date": "2026-11-29",

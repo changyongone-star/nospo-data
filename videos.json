@@ -4369,5 +4369,18 @@
   "event": "라리가",
   "quality": 1,
   "emb": true
+ },
+ {
+  "id": "4Qo5bbMfJfM",
+  "published": "2026-11-29T22:00:37+00:00",
+  "leagueId": "epl",
+  "a": "epl:아스날",
+  "b": "epl:맨시티",
+  "unit": "single",
+  "n": null,
+  "stage": "12R",
+  "event": "프리미어리그",
+  "quality": 1,
+  "emb": true
  }
 ]

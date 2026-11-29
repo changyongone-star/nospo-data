@@ -554,19 +554,6 @@
   "emb": true
  },
  {
-  "id": "ejMdL3m6Dpc",
-  "published": "2026-10-30T12:51:08Z",
-  "leagueId": "kbo",
-  "a": "kbo-samsung",
-  "b": "kbo-kia",
-  "unit": "game",
-  "n": 4,
-  "stage": "플레이오프",
-  "event": "2026 신한 SOL KBO 포스트시즌",
-  "dateStr": "10/30",
-  "emb": true
- },
- {
   "id": "U1F1ZSWGiwk",
   "published": "2026-11-07T22:00:30Z",
   "leagueId": "epl",

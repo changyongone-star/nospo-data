@@ -1528,6 +1528,38 @@
   ]
  },
  {
+  "matchId": "m-41c148a103",
+  "leagueId": "kbo",
+  "date": "2026-11-01",
+  "league": "KBO 플레이오프",
+  "teamA": "kbo-kia",
+  "teamB": "kbo-samsung",
+  "bestOf": 5,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": null
+   },
+   {
+    "setNo": 2,
+    "videoId": null
+   },
+   {
+    "setNo": 3,
+    "videoId": null
+   },
+   {
+    "setNo": 4,
+    "videoId": null
+   },
+   {
+    "setNo": 5,
+    "videoId": "IT2iLKT3a6c"
+   }
+  ]
+ },
+ {
   "matchId": "w26-d7-g2-hle",
   "date": "2026-10-31",
   "league": "월즈 스위스",
@@ -1668,38 +1700,6 @@
    {
     "setNo": 1,
     "videoId": "H_aXpHDJvsk"
-   }
-  ]
- },
- {
-  "matchId": "m-41c148a103",
-  "leagueId": "kbo",
-  "date": "2026-10-30",
-  "league": "KBO 플레이오프",
-  "teamA": "kbo-kia",
-  "teamB": "kbo-samsung",
-  "bestOf": 5,
-  "ready": true,
-  "sets": [
-   {
-    "setNo": 1,
-    "videoId": null
-   },
-   {
-    "setNo": 2,
-    "videoId": null
-   },
-   {
-    "setNo": 3,
-    "videoId": null
-   },
-   {
-    "setNo": 4,
-    "videoId": "ejMdL3m6Dpc"
-   },
-   {
-    "setNo": 5,
-    "videoId": "IT2iLKT3a6c"
    }
   ]
  },

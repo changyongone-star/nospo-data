@@ -48,6 +48,22 @@
   ]
  },
  {
+  "matchId": "m-d3b7bec7e8",
+  "leagueId": "kleague",
+  "date": "2026-11-29",
+  "league": "K리그1 37R",
+  "teamA": "kleague:울산",
+  "teamB": "kleague:전북",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "H4qJmCheGh4"
+   }
+  ]
+ },
+ {
   "matchId": "m-b2c59d7a38",
   "leagueId": "epl",
   "date": "2026-11-28",

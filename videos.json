@@ -896,30 +896,6 @@
   "emb": true
  },
  {
-  "id": "UEGOFxU0-zk",
-  "published": "2026-11-01T00:07:13Z",
-  "leagueId": "lol",
-  "a": "blg",
-  "b": "hle",
-  "unit": "match",
-  "n": null,
-  "stage": "스위스 Day8",
-  "event": "2026 월드 챔피언십",
-  "emb": true
- },
- {
-  "id": "JiMGn1UECdM",
-  "published": "2026-11-01T00:03:29Z",
-  "leagueId": "lol",
-  "a": "blg",
-  "b": "hle",
-  "unit": "game",
-  "n": 2,
-  "stage": "스위스 Day8",
-  "event": "2026 월드 챔피언십",
-  "emb": true
- },
- {
   "id": "shKl4TLb28Y",
   "published": "2026-11-09T02:14:01Z",
   "leagueId": "nba",

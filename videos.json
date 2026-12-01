@@ -4437,5 +4437,33 @@
   "dateStr": "2026/11/29",
   "quality": 2,
   "emb": false
+ },
+ {
+  "id": "NjPJPb1U5j4",
+  "published": "2026-12-01T02:45:33+00:00",
+  "leagueId": "nba",
+  "a": "nba-den",
+  "b": "nba-det",
+  "unit": "single",
+  "n": null,
+  "stage": "",
+  "event": "NBA",
+  "dateStr": "2026/11/30",
+  "quality": 1,
+  "emb": false
+ },
+ {
+  "id": "80ZKyBS4hfM",
+  "published": "2026-12-01T02:43:33+00:00",
+  "leagueId": "nba",
+  "a": "nba-was",
+  "b": "nba-cha",
+  "unit": "single",
+  "n": null,
+  "stage": "",
+  "event": "NBA",
+  "dateStr": "2026/11/30",
+  "quality": 1,
+  "emb": false
  }
 ]

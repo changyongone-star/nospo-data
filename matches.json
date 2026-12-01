@@ -64,6 +64,38 @@
   ]
  },
  {
+  "matchId": "m-6c2e181594",
+  "leagueId": "nba",
+  "date": "2026-11-30",
+  "league": "NBA",
+  "teamA": "nba-bkn",
+  "teamB": "nba-okc",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "Xy2RTxtXDvA"
+   }
+  ]
+ },
+ {
+  "matchId": "m-c671d2039d",
+  "leagueId": "nba",
+  "date": "2026-11-30",
+  "league": "NBA",
+  "teamA": "nba-hou",
+  "teamB": "nba-lal",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "8XRMkfbrNm4"
+   }
+  ]
+ },
+ {
   "matchId": "m-8167b88d06",
   "leagueId": "epl",
   "date": "2026-11-29",

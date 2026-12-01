@@ -4507,5 +4507,19 @@
   "dateStr": "2026/11/30",
   "quality": 1,
   "emb": false
+ },
+ {
+  "id": "esiHKlt13Fg",
+  "published": "2026-12-01T03:51:56+00:00",
+  "leagueId": "nba",
+  "a": "nba-bos",
+  "b": "nba-dal",
+  "unit": "single",
+  "n": null,
+  "stage": "",
+  "event": "NBA",
+  "dateStr": "2026/11/30",
+  "quality": 1,
+  "emb": false
  }
 ]

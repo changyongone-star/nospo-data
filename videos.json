@@ -4624,5 +4624,18 @@
   "dateStr": "2026/12/1",
   "quality": 1,
   "emb": false
+ },
+ {
+  "id": "WrOfbmsR7WM",
+  "published": "2026-12-02T22:17:39+00:00",
+  "leagueId": "laliga",
+  "a": "laliga:레알 소시에다드",
+  "b": "laliga:레알 마드리드",
+  "unit": "single",
+  "n": null,
+  "stage": "23R",
+  "event": "라리가",
+  "quality": 1,
+  "emb": true
  }
 ]

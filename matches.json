@@ -48,6 +48,22 @@
   ]
  },
  {
+  "matchId": "m-62d2821fb8",
+  "leagueId": "laliga",
+  "date": "2026-12-03",
+  "league": "라리가 23R",
+  "teamA": "laliga:AT. 마드리드",
+  "teamB": "laliga:바르셀로나",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "Rz6scGqb1Ww"
+   }
+  ]
+ },
+ {
   "matchId": "m-0c21383cda",
   "leagueId": "epl",
   "date": "2026-11-30",

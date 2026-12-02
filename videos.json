@@ -4650,5 +4650,18 @@
   "event": "프리미어리그",
   "quality": 1,
   "emb": true
+ },
+ {
+  "id": "RApOpofNMIg",
+  "published": "2026-12-02T23:09:43+00:00",
+  "leagueId": "epl",
+  "a": "epl:리버풀",
+  "b": "epl:선덜랜드",
+  "unit": "single",
+  "n": null,
+  "stage": "13R",
+  "event": "프리미어리그",
+  "quality": 1,
+  "emb": true
  }
 ]

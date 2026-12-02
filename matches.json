@@ -32,6 +32,22 @@
   ]
  },
  {
+  "matchId": "m-c6d3ab2f44",
+  "leagueId": "epl",
+  "date": "2026-12-03",
+  "league": "프리미어리그 13R",
+  "teamA": "epl:리버풀",
+  "teamB": "epl:선덜랜드",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "RApOpofNMIg"
+   }
+  ]
+ },
+ {
   "matchId": "m-0c21383cda",
   "leagueId": "epl",
   "date": "2026-11-30",

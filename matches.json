@@ -16,6 +16,22 @@
   ]
  },
  {
+  "matchId": "m-7d4a66bd78",
+  "leagueId": "epl",
+  "date": "2026-12-03",
+  "league": "프리미어리그 13R",
+  "teamA": "epl:리즈",
+  "teamB": "epl:맨시티",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "pJLTHSKD0mQ"
+   }
+  ]
+ },
+ {
   "matchId": "m-0c21383cda",
   "leagueId": "epl",
   "date": "2026-11-30",

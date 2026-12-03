@@ -112,6 +112,22 @@
   ]
  },
  {
+  "matchId": "m-930098b510",
+  "leagueId": "nba",
+  "date": "2026-12-02",
+  "league": "NBA",
+  "teamA": "nba-sas",
+  "teamB": "nba-tor",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "A4ex8z--kx0"
+   }
+  ]
+ },
+ {
   "matchId": "m-0c21383cda",
   "leagueId": "epl",
   "date": "2026-11-30",

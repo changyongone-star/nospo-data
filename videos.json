@@ -4676,5 +4676,18 @@
   "event": "라리가",
   "quality": 1,
   "emb": true
+ },
+ {
+  "id": "XloPV9o_ZB8",
+  "published": "2026-12-03T00:09:13+00:00",
+  "leagueId": "epl",
+  "a": "epl:브렌트포드",
+  "b": "epl:아스날",
+  "unit": "single",
+  "n": null,
+  "stage": "13R",
+  "event": "프리미어리그",
+  "quality": 1,
+  "emb": true
  }
 ]

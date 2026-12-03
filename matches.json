@@ -112,6 +112,38 @@
   ]
  },
  {
+  "matchId": "m-325dae0302",
+  "leagueId": "kbl",
+  "date": "2026-12-03",
+  "league": "KBL",
+  "teamA": "kbl-kgc",
+  "teamB": "kbl-lg",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "UZ5mFA4CO5w"
+   }
+  ]
+ },
+ {
+  "matchId": "m-bb30b33517",
+  "leagueId": "kbl",
+  "date": "2026-12-03",
+  "league": "KBL",
+  "teamA": "kbl-sk",
+  "teamB": "kbl-sono",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "8HmraMsmK64"
+   }
+  ]
+ },
+ {
   "matchId": "m-930098b510",
   "leagueId": "nba",
   "date": "2026-12-02",

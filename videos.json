@@ -246,19 +246,6 @@
   "emb": true
  },
  {
-  "id": "Okk7fj8lGQY",
-  "published": "2026-11-03T18:00:34Z",
-  "leagueId": "kbl",
-  "a": "kbl-kcc",
-  "b": "kbl-sono",
-  "unit": "single",
-  "n": null,
-  "stage": "",
-  "event": "2026-27 KCC 프로농구",
-  "dateStr": "11/3",
-  "emb": true
- },
- {
   "id": "wCS7KZ6LRqo",
   "published": "2026-11-07T08:30:31+00:00",
   "leagueId": "kleague",
@@ -4898,5 +4885,31 @@
   "dateStr": "2026/12/2",
   "quality": 1,
   "emb": false
+ },
+ {
+  "id": "UZ5mFA4CO5w",
+  "published": "2026-12-03T18:00:33+00:00",
+  "leagueId": "kbl",
+  "a": "kbl-lg",
+  "b": "kbl-kgc",
+  "unit": "single",
+  "n": null,
+  "stage": "",
+  "event": "2026-27 KCC 프로농구",
+  "dateStr": "12/3",
+  "emb": true
+ },
+ {
+  "id": "8HmraMsmK64",
+  "published": "2026-12-03T18:00:15+00:00",
+  "leagueId": "kbl",
+  "a": "kbl-sono",
+  "b": "kbl-sk",
+  "unit": "single",
+  "n": null,
+  "stage": "",
+  "event": "2026-27 KCC 프로농구",
+  "dateStr": "12/3",
+  "emb": true
  }
 ]

@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-03T06:37:29.415Z",
+ "checkedAt": "2026-12-03T07:58:52.186Z",
  "matches": 127,
  "latestByLeague": {
   "laliga": "2026-12-03",
@@ -27,8 +27,8 @@
    "apiAdded": 0
   },
   "NBA": {
-   "parsed": 12,
-   "apiParsed": 28,
+   "parsed": 9,
+   "apiParsed": 25,
    "apiAdded": 0
   }
  }

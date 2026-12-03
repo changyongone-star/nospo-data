@@ -128,6 +128,22 @@
   ]
  },
  {
+  "matchId": "m-68bd3b3a22",
+  "leagueId": "nba",
+  "date": "2026-12-02",
+  "league": "NBA",
+  "teamA": "nba-lac",
+  "teamB": "nba-min",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "3C1q0M6AMNs"
+   }
+  ]
+ },
+ {
   "matchId": "m-0c21383cda",
   "leagueId": "epl",
   "date": "2026-11-30",

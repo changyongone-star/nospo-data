@@ -80,6 +80,22 @@
   ]
  },
  {
+  "matchId": "m-045708e0b6",
+  "leagueId": "epl",
+  "date": "2026-12-03",
+  "league": "프리미어리그 13R",
+  "teamA": "epl:뉴캐슬",
+  "teamB": "epl:맨유",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "gzmHsBvQcbU"
+   }
+  ]
+ },
+ {
   "matchId": "m-0c21383cda",
   "leagueId": "epl",
   "date": "2026-11-30",

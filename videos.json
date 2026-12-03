@@ -4689,5 +4689,18 @@
   "event": "프리미어리그",
   "quality": 1,
   "emb": true
+ },
+ {
+  "id": "gzmHsBvQcbU",
+  "published": "2026-12-03T00:15:37+00:00",
+  "leagueId": "epl",
+  "a": "epl:뉴캐슬",
+  "b": "epl:맨유",
+  "unit": "single",
+  "n": null,
+  "stage": "13R",
+  "event": "프리미어리그",
+  "quality": 1,
+  "emb": true
  }
 ]

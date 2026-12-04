@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-04T02:56:07.726Z",
+ "checkedAt": "2026-12-04T04:17:24.283Z",
  "matches": 130,
  "latestByLeague": {
   "epl": "2026-12-04",
@@ -14,7 +14,7 @@
   "LCK": {
    "parsed": 10,
    "apiParsed": 28,
-   "apiAdded": 0
+   "apiAdded": 1
   },
   "TVING SPORTS": {
    "parsed": 11,
@@ -27,8 +27,8 @@
    "apiAdded": 0
   },
   "NBA": {
-   "parsed": 6,
-   "apiParsed": 23,
+   "parsed": 7,
+   "apiParsed": 25,
    "apiAdded": 0
   }
  }

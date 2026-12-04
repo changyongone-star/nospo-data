@@ -16,6 +16,38 @@
   ]
  },
  {
+  "matchId": "m-a68b8409be",
+  "leagueId": "kbl",
+  "date": "2026-12-04",
+  "league": "KBL",
+  "teamA": "kbl-kcc",
+  "teamB": "kbl-samsung",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "4-1kJER_ka8"
+   }
+  ]
+ },
+ {
+  "matchId": "m-fd675b7638",
+  "leagueId": "kbl",
+  "date": "2026-12-04",
+  "league": "KBL",
+  "teamA": "kbl-kt",
+  "teamB": "kbl-mobis",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "DkhuMHCMraE"
+   }
+  ]
+ },
+ {
   "matchId": "m-a7f17d4b3b",
   "leagueId": "laliga",
   "date": "2026-12-03",

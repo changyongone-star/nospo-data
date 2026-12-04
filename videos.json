@@ -4911,5 +4911,18 @@
   "event": "2026-27 KCC 프로농구",
   "dateStr": "12/3",
   "emb": true
+ },
+ {
+  "id": "0-Ru_oD7oTE",
+  "published": "2026-12-03T23:54:38+00:00",
+  "leagueId": "epl",
+  "a": "epl:토트넘",
+  "b": "epl:풀럼",
+  "unit": "single",
+  "n": null,
+  "stage": "13R",
+  "event": "프리미어리그",
+  "quality": 1,
+  "emb": true
  }
 ]

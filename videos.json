@@ -1,17 +1,5 @@
 [
  {
-  "id": "HQWlsD-zCNw",
-  "published": "2026-11-04T03:25:40Z",
-  "leagueId": "lol",
-  "a": "ig",
-  "b": "tes",
-  "unit": "match",
-  "n": null,
-  "stage": "녹아웃 8강 Day1",
-  "event": "2026 월드 챔피언십",
-  "emb": true
- },
- {
   "id": "zEbNYJKGGZY",
   "published": "2026-11-04T23:09:31Z",
   "leagueId": "lol",
@@ -4924,5 +4912,19 @@
   "event": "프리미어리그",
   "quality": 1,
   "emb": true
+ },
+ {
+  "id": "cRisdLtVM0k",
+  "published": "2026-12-04T03:23:29+00:00",
+  "leagueId": "nba",
+  "a": "nba-was",
+  "b": "nba-mia",
+  "unit": "single",
+  "n": null,
+  "stage": "",
+  "event": "NBA",
+  "dateStr": "2026/12/3",
+  "quality": 1,
+  "emb": false
  }
 ]

@@ -5054,5 +5054,31 @@
   "event": "K리그1",
   "quality": 2,
   "emb": true
+ },
+ {
+  "id": "NFXw2WUOK1o",
+  "published": "2026-12-05T13:00:14+00:00",
+  "leagueId": "kbl",
+  "a": "kbl-sono",
+  "b": "kbl-kgc",
+  "unit": "single",
+  "n": null,
+  "stage": "",
+  "event": "2026-27 KCC 프로농구",
+  "dateStr": "12/5",
+  "emb": true
+ },
+ {
+  "id": "FoDarDT6ves",
+  "published": "2026-12-05T13:00:11+00:00",
+  "leagueId": "kbl",
+  "a": "kbl-lg",
+  "b": "kbl-kogas",
+  "unit": "single",
+  "n": null,
+  "stage": "",
+  "event": "2026-27 KCC 프로농구",
+  "dateStr": "12/5",
+  "emb": true
  }
 ]

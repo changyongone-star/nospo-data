@@ -1550,28 +1550,12 @@
   "league": "월즈 녹아웃 8강",
   "teamA": "gen",
   "teamB": "lyon",
-  "bestOf": 5,
+  "bestOf": 1,
   "ready": true,
   "sets": [
    {
     "setNo": 1,
-    "videoId": null
-   },
-   {
-    "setNo": 2,
-    "videoId": null
-   },
-   {
-    "setNo": 3,
-    "videoId": "enjWZVxWA0Q"
-   },
-   {
-    "setNo": 4,
-    "videoId": null
-   },
-   {
-    "setNo": 5,
-    "videoId": null
+    "videoId": "fcGG5H8fi3Q"
    }
   ]
  },

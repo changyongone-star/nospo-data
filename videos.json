@@ -1,17 +1,5 @@
 [
  {
-  "id": "fcGG5H8fi3Q",
-  "published": "2026-11-05T01:28:06Z",
-  "leagueId": "lol",
-  "a": "gen",
-  "b": "lyon",
-  "unit": "match",
-  "n": null,
-  "stage": "녹아웃 8강 Day2",
-  "event": "2026 월드 챔피언십",
-  "emb": true
- },
- {
   "id": "lyhJoGKKaOc",
   "published": "2026-11-05T23:14:21Z",
   "leagueId": "lol",
@@ -169,19 +157,6 @@
   "stage": "",
   "event": "2026-27 KCC 프로농구",
   "dateStr": "11/5",
-  "emb": true
- },
- {
-  "id": "KVh6e3E22OU",
-  "published": "2026-11-05T01:34:15Z",
-  "leagueId": "kbl",
-  "a": "kbl-sk",
-  "b": "kbl-kogas",
-  "unit": "single",
-  "n": null,
-  "stage": "",
-  "event": "2026-27 KCC 프로농구",
-  "dateStr": "11/4",
   "emb": true
  },
  {

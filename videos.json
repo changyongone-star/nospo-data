@@ -5080,5 +5080,18 @@
   "event": "2026-27 KCC 프로농구",
   "dateStr": "12/5",
   "emb": true
+ },
+ {
+  "id": "O3J1Ja4CpXY",
+  "published": "2026-12-05T18:45:11+00:00",
+  "leagueId": "epl",
+  "a": "epl:첼시",
+  "b": "epl:리버풀",
+  "unit": "single",
+  "n": null,
+  "stage": "14R",
+  "event": "프리미어리그",
+  "quality": 1,
+  "emb": true
  }
 ]

@@ -5093,5 +5093,18 @@
   "event": "프리미어리그",
   "quality": 1,
   "emb": true
+ },
+ {
+  "id": "VaaPYCVeRk4",
+  "published": "2026-12-05T22:00:11+00:00",
+  "leagueId": "epl",
+  "a": "epl:맨유",
+  "b": "epl:코번트리",
+  "unit": "single",
+  "n": null,
+  "stage": "14R",
+  "event": "프리미어리그",
+  "quality": 1,
+  "emb": true
  }
 ]

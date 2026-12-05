@@ -16,6 +16,22 @@
   ]
  },
  {
+  "matchId": "m-e0fba6585d",
+  "leagueId": "epl",
+  "date": "2026-12-06",
+  "league": "프리미어리그 14R",
+  "teamA": "epl:맨유",
+  "teamB": "epl:코번트리",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "VaaPYCVeRk4"
+   }
+  ]
+ },
+ {
   "matchId": "m-c507021aa0",
   "leagueId": "kleague",
   "date": "2026-12-05",

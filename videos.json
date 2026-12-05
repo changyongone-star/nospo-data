@@ -4976,5 +4976,44 @@
   "dateStr": "2026/12/4",
   "quality": 1,
   "emb": false
+ },
+ {
+  "id": "o8lbemn6f88",
+  "published": "2026-12-05T08:30:29+00:00",
+  "leagueId": "kleague",
+  "a": "kleague:안양",
+  "b": "kleague:광주",
+  "unit": "single",
+  "n": null,
+  "stage": "38R",
+  "event": "K리그1",
+  "quality": 1,
+  "emb": true
+ },
+ {
+  "id": "8Y9JKcCGKSM",
+  "published": "2026-12-05T08:30:11+00:00",
+  "leagueId": "kleague",
+  "a": "kleague:제주",
+  "b": "kleague:부천",
+  "unit": "single",
+  "n": null,
+  "stage": "38R",
+  "event": "K리그1",
+  "quality": 1,
+  "emb": true
+ },
+ {
+  "id": "J4_uEl2p2a0",
+  "published": "2026-12-05T08:30:03+00:00",
+  "leagueId": "kleague",
+  "a": "kleague:김천",
+  "b": "kleague:포항",
+  "unit": "single",
+  "n": null,
+  "stage": "38R",
+  "event": "K리그1",
+  "quality": 1,
+  "emb": true
  }
 ]

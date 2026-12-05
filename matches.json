@@ -48,22 +48,6 @@
   ]
  },
  {
-  "matchId": "m-1b03106736",
-  "leagueId": "nba",
-  "date": "2026-12-04",
-  "league": "NBA · NBA컵",
-  "teamA": "nba-atl",
-  "teamB": "nba-phi",
-  "bestOf": 1,
-  "ready": true,
-  "sets": [
-   {
-    "setNo": 1,
-    "videoId": "5uLQZjNOxnw"
-   }
-  ]
- },
- {
   "matchId": "m-a7f17d4b3b",
   "leagueId": "laliga",
   "date": "2026-12-03",

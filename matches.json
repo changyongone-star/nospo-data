@@ -112,6 +112,38 @@
   ]
  },
  {
+  "matchId": "m-e99f1f966f",
+  "leagueId": "kbl",
+  "date": "2026-12-06",
+  "league": "KBL",
+  "teamA": "kbl-kcc",
+  "teamB": "kbl-kt",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "hkBnnMRyRNg"
+   }
+  ]
+ },
+ {
+  "matchId": "m-e4edfe7c3b",
+  "leagueId": "kbl",
+  "date": "2026-12-06",
+  "league": "KBL",
+  "teamA": "kbl-kogas",
+  "teamB": "kbl-samsung",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "rmKGwQUg660"
+   }
+  ]
+ },
+ {
   "matchId": "m-c507021aa0",
   "leagueId": "kleague",
   "date": "2026-12-05",

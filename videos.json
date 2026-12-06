@@ -5244,5 +5244,18 @@
   "dateStr": "2026/12/6",
   "quality": 1,
   "emb": false
+ },
+ {
+  "id": "K-Gt_HGZ03M",
+  "published": "2026-12-06T23:51:49+00:00",
+  "leagueId": "laliga",
+  "a": "laliga:AT. 마드리드",
+  "b": "laliga:레알 베티스",
+  "unit": "single",
+  "n": null,
+  "stage": "15R",
+  "event": "라리가",
+  "quality": 1,
+  "emb": true
  }
 ]

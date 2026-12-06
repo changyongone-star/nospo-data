@@ -48,6 +48,22 @@
   ]
  },
  {
+  "matchId": "m-d307ee187f",
+  "leagueId": "laliga",
+  "date": "2026-12-07",
+  "league": "라리가 15R",
+  "teamA": "laliga:AT. 마드리드",
+  "teamB": "laliga:레알 베티스",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "K-Gt_HGZ03M"
+   }
+  ]
+ },
+ {
   "matchId": "m-e84ca622be",
   "leagueId": "epl",
   "date": "2026-12-06",

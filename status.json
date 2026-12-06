@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-06T02:16:41.603Z",
+ "checkedAt": "2026-12-06T03:38:02.624Z",
  "matches": 142,
  "latestByLeague": {
   "epl": "2026-12-06",
@@ -22,13 +22,13 @@
    "apiAdded": 1
   },
   "쿠팡플레이 스포츠": {
-   "parsed": 5,
+   "parsed": 4,
    "apiParsed": 13,
    "apiAdded": 0
   },
   "NBA": {
-   "parsed": 4,
-   "apiParsed": 22,
+   "parsed": 5,
+   "apiParsed": 23,
    "apiAdded": 0
   }
  }

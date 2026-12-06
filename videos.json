@@ -5084,5 +5084,19 @@
   "event": "프리미어리그",
   "quality": 1,
   "emb": true
+ },
+ {
+  "id": "0oJF7C4bUPQ",
+  "published": "2026-12-06T03:22:00+00:00",
+  "leagueId": "nba",
+  "a": "nba-bos",
+  "b": "nba-det",
+  "unit": "single",
+  "n": null,
+  "stage": "NBA컵",
+  "event": "NBA",
+  "dateStr": "2026/12/5",
+  "quality": 1,
+  "emb": false
  }
 ]

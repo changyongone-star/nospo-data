@@ -16,6 +16,22 @@
   ]
  },
  {
+  "matchId": "m-af2998023d",
+  "leagueId": "laliga",
+  "date": "2026-12-07",
+  "league": "라리가 15R",
+  "teamA": "laliga:레알 마드리드",
+  "teamB": "laliga:아틀레틱",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "2Idz17R43pE"
+   }
+  ]
+ },
+ {
   "matchId": "m-e84ca622be",
   "leagueId": "epl",
   "date": "2026-12-06",

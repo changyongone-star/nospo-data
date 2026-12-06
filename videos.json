@@ -840,20 +840,6 @@
   "emb": false
  },
  {
-  "id": "ufkeiEsJrx0",
-  "published": "2026-11-06T05:58:15Z",
-  "leagueId": "nba",
-  "a": "nba-mia",
-  "b": "nba-gsw",
-  "unit": "single",
-  "n": null,
-  "stage": "",
-  "event": "NBA",
-  "dateStr": "2026/11/5",
-  "quality": 1,
-  "emb": false
- },
- {
   "id": "dY-RkRu3MpA",
   "published": "2026-11-09T04:58:20Z",
   "leagueId": "nba",

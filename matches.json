@@ -1648,6 +1648,46 @@
   ]
  },
  {
+  "matchId": "m-06d04f2110",
+  "leagueId": "kbo",
+  "date": "2026-11-07",
+  "league": "KBO 한국시리즈",
+  "teamA": "kbo-kt",
+  "teamB": "kbo-samsung",
+  "bestOf": 7,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": null
+   },
+   {
+    "setNo": 2,
+    "videoId": null
+   },
+   {
+    "setNo": 3,
+    "videoId": null
+   },
+   {
+    "setNo": 4,
+    "videoId": "IT67rwYSXvA"
+   },
+   {
+    "setNo": 5,
+    "videoId": "H8ydwy0nGOI"
+   },
+   {
+    "setNo": 6,
+    "videoId": null
+   },
+   {
+    "setNo": 7,
+    "videoId": null
+   }
+  ]
+ },
+ {
   "matchId": "m-e57bc53868",
   "leagueId": "lol",
   "date": "2026-11-06",
@@ -1708,46 +1748,6 @@
    {
     "setNo": 1,
     "videoId": "YEe4-NOi--4"
-   }
-  ]
- },
- {
-  "matchId": "m-06d04f2110",
-  "leagueId": "kbo",
-  "date": "2026-11-06",
-  "league": "KBO 한국시리즈",
-  "teamA": "kbo-kt",
-  "teamB": "kbo-samsung",
-  "bestOf": 7,
-  "ready": true,
-  "sets": [
-   {
-    "setNo": 1,
-    "videoId": null
-   },
-   {
-    "setNo": 2,
-    "videoId": null
-   },
-   {
-    "setNo": 3,
-    "videoId": "4PR9g8KArTo"
-   },
-   {
-    "setNo": 4,
-    "videoId": "IT67rwYSXvA"
-   },
-   {
-    "setNo": 5,
-    "videoId": "H8ydwy0nGOI"
-   },
-   {
-    "setNo": 6,
-    "videoId": null
-   },
-   {
-    "setNo": 7,
-    "videoId": null
    }
   ]
  },

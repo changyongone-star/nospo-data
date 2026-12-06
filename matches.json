@@ -64,6 +64,54 @@
   ]
  },
  {
+  "matchId": "m-44c788a5ce",
+  "leagueId": "kleague",
+  "date": "2026-12-06",
+  "league": "K리그1 38R",
+  "teamA": "kleague:강원",
+  "teamB": "kleague:서울",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "PC3Rg8B6qr8"
+   }
+  ]
+ },
+ {
+  "matchId": "m-b3a5adefb7",
+  "leagueId": "kleague",
+  "date": "2026-12-06",
+  "league": "K리그1 38R",
+  "teamA": "kleague:인천",
+  "teamB": "kleague:전북",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "RFJHEeIvGS4"
+   }
+  ]
+ },
+ {
+  "matchId": "m-f8073ccc57",
+  "leagueId": "kleague",
+  "date": "2026-12-06",
+  "league": "K리그1 38R",
+  "teamA": "kleague:대전",
+  "teamB": "kleague:울산",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "5YfrSsYUuG4"
+   }
+  ]
+ },
+ {
   "matchId": "m-c507021aa0",
   "leagueId": "kleague",
   "date": "2026-12-05",

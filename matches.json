@@ -160,38 +160,6 @@
   ]
  },
  {
-  "matchId": "m-eccdcb7e16",
-  "leagueId": "nba",
-  "date": "2026-12-05",
-  "league": "NBA · NBA컵",
-  "teamA": "nba-bos",
-  "teamB": "nba-det",
-  "bestOf": 1,
-  "ready": true,
-  "sets": [
-   {
-    "setNo": 1,
-    "videoId": "SX6K9DxiW2M"
-   }
-  ]
- },
- {
-  "matchId": "m-a1891e969a",
-  "leagueId": "nba",
-  "date": "2026-12-05",
-  "league": "NBA · NBA컵",
-  "teamA": "nba-mem",
-  "teamB": "nba-por",
-  "bestOf": 1,
-  "ready": true,
-  "sets": [
-   {
-    "setNo": 1,
-    "videoId": "Ygn13xWQnp0"
-   }
-  ]
- },
- {
   "matchId": "m-f9126de1ca",
   "leagueId": "epl",
   "date": "2026-12-04",

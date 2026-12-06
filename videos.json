@@ -573,7 +573,7 @@
  },
  {
   "id": "dIKGNynTfpo",
-  "published": "2026-11-08T23:13:14Z",
+  "published": "2026-11-08T23:13:14+00:00",
   "leagueId": "lol",
   "a": "blg",
   "b": "t1",
@@ -585,7 +585,7 @@
  },
  {
   "id": "-ci-Ursh0XQ",
-  "published": "2026-11-09T00:02:34Z",
+  "published": "2026-11-09T00:02:34+00:00",
   "leagueId": "lol",
   "a": "blg",
   "b": "t1",
@@ -597,7 +597,7 @@
  },
  {
   "id": "r503bsF16-o",
-  "published": "2026-11-09T01:02:05Z",
+  "published": "2026-11-09T01:02:05+00:00",
   "leagueId": "lol",
   "a": "blg",
   "b": "t1",
@@ -609,7 +609,7 @@
  },
  {
   "id": "rQTHR3aL0SE",
-  "published": "2026-11-09T02:10:07Z",
+  "published": "2026-11-09T02:10:07+00:00",
   "leagueId": "lol",
   "a": "blg",
   "b": "t1",
@@ -621,7 +621,7 @@
  },
  {
   "id": "EZC69nAoOMs",
-  "published": "2026-11-09T01:58:15Z",
+  "published": "2026-11-09T01:58:15+00:00",
   "leagueId": "lol",
   "a": "blg",
   "b": "t1",
@@ -1603,7 +1603,7 @@
  },
  {
   "id": "j4UP9fVpZsA",
-  "published": "2026-11-14T21:30:00Z",
+  "published": "2026-11-14T21:30:00+00:00",
   "leagueId": "lol",
   "a": "gen",
   "b": "blg",
@@ -1615,7 +1615,7 @@
  },
  {
   "id": "PKf7Dzxeshs",
-  "published": "2026-11-14T22:52:25Z",
+  "published": "2026-11-14T22:52:25+00:00",
   "leagueId": "lol",
   "a": "gen",
   "b": "blg",
@@ -1627,7 +1627,7 @@
  },
  {
   "id": "-_AagknPhzM",
-  "published": "2026-11-14T23:38:24Z",
+  "published": "2026-11-14T23:38:24+00:00",
   "leagueId": "lol",
   "a": "gen",
   "b": "blg",
@@ -1639,7 +1639,7 @@
  },
  {
   "id": "huFH_r9JjPA",
-  "published": "2026-11-15T00:30:00Z",
+  "published": "2026-11-15T00:30:00+00:00",
   "leagueId": "lol",
   "a": "gen",
   "b": "blg",
@@ -1651,7 +1651,7 @@
  },
  {
   "id": "qhldObL8zpY",
-  "published": "2026-11-15T00:50:58Z",
+  "published": "2026-11-15T00:50:58+00:00",
   "leagueId": "lol",
   "a": "gen",
   "b": "blg",
@@ -2399,7 +2399,7 @@
  },
  {
   "id": "hIZr38K3hvo",
-  "published": "2026-11-19T18:00:32Z",
+  "published": "2026-11-19T18:00:32+00:00",
   "leagueId": "kbl",
   "a": "kbl-kt",
   "b": "kbl-sk",
@@ -4687,7 +4687,7 @@
  },
  {
   "id": "UZ5mFA4CO5w",
-  "published": "2026-12-03T18:00:33Z",
+  "published": "2026-12-03T18:00:33+00:00",
   "leagueId": "kbl",
   "a": "kbl-lg",
   "b": "kbl-kgc",
@@ -4700,7 +4700,7 @@
  },
  {
   "id": "8HmraMsmK64",
-  "published": "2026-12-03T18:00:15Z",
+  "published": "2026-12-03T18:00:15+00:00",
   "leagueId": "kbl",
   "a": "kbl-sono",
   "b": "kbl-sk",
@@ -4782,7 +4782,7 @@
  },
  {
   "id": "4-1kJER_ka8",
-  "published": "2026-12-04T18:00:37Z",
+  "published": "2026-12-04T18:00:37+00:00",
   "leagueId": "kbl",
   "a": "kbl-kcc",
   "b": "kbl-samsung",
@@ -4795,7 +4795,7 @@
  },
  {
   "id": "DkhuMHCMraE",
-  "published": "2026-12-04T18:00:37Z",
+  "published": "2026-12-04T18:00:37+00:00",
   "leagueId": "kbl",
   "a": "kbl-kt",
   "b": "kbl-mobis",
@@ -4822,7 +4822,7 @@
  },
  {
   "id": "ZETZA0JPqFg",
-  "published": "2026-12-05T05:45:28Z",
+  "published": "2026-12-05T05:45:28+00:00",
   "leagueId": "nba",
   "a": "nba-phi",
   "b": "nba-atl",
@@ -4836,7 +4836,7 @@
  },
  {
   "id": "3yzuH9mJBuw",
-  "published": "2026-12-05T07:50:32Z",
+  "published": "2026-12-05T07:50:32+00:00",
   "leagueId": "nba",
   "a": "nba-sas",
   "b": "nba-dal",
@@ -4850,7 +4850,7 @@
  },
  {
   "id": "rfpn30Gjlas",
-  "published": "2026-12-05T05:42:43Z",
+  "published": "2026-12-05T05:42:43+00:00",
   "leagueId": "nba",
   "a": "nba-sas",
   "b": "nba-dal",
@@ -4942,7 +4942,7 @@
  },
  {
   "id": "NFXw2WUOK1o",
-  "published": "2026-12-05T13:00:14Z",
+  "published": "2026-12-05T13:00:14+00:00",
   "leagueId": "kbl",
   "a": "kbl-sono",
   "b": "kbl-kgc",
@@ -4955,7 +4955,7 @@
  },
  {
   "id": "FoDarDT6ves",
-  "published": "2026-12-05T13:00:11Z",
+  "published": "2026-12-05T13:00:11+00:00",
   "leagueId": "kbl",
   "a": "kbl-lg",
   "b": "kbl-kogas",
@@ -4968,7 +4968,7 @@
  },
  {
   "id": "is3T-wvg6G4",
-  "published": "2026-12-05T15:30:06Z",
+  "published": "2026-12-05T15:30:06+00:00",
   "leagueId": "kbl",
   "a": "kbl-db",
   "b": "kbl-sk",
@@ -5033,7 +5033,7 @@
  },
  {
   "id": "0oJF7C4bUPQ",
-  "published": "2026-12-06T03:22:00Z",
+  "published": "2026-12-06T03:22:00+00:00",
   "leagueId": "nba",
   "a": "nba-bos",
   "b": "nba-det",
@@ -5047,7 +5047,7 @@
  },
  {
   "id": "SX6K9DxiW2M",
-  "published": "2026-12-06T05:28:38Z",
+  "published": "2026-12-06T05:28:38+00:00",
   "leagueId": "nba",
   "a": "nba-bos",
   "b": "nba-det",
@@ -5061,7 +5061,7 @@
  },
  {
   "id": "Ygn13xWQnp0",
-  "published": "2026-12-06T05:37:48Z",
+  "published": "2026-12-06T05:37:48+00:00",
   "leagueId": "nba",
   "a": "nba-mem",
   "b": "nba-por",
@@ -5075,7 +5075,7 @@
  },
  {
   "id": "Y6f5z-7N2zs",
-  "published": "2026-12-06T06:17:37Z",
+  "published": "2026-12-06T06:17:37+00:00",
   "leagueId": "nba",
   "a": "nba-mem",
   "b": "nba-por",
@@ -5089,7 +5089,7 @@
  },
  {
   "id": "PC3Rg8B6qr8",
-  "published": "2026-12-06T08:30:21Z",
+  "published": "2026-12-06T08:30:21+00:00",
   "leagueId": "kleague",
   "a": "kleague:강원",
   "b": "kleague:서울",
@@ -5102,7 +5102,7 @@
  },
  {
   "id": "RFJHEeIvGS4",
-  "published": "2026-12-06T08:30:19Z",
+  "published": "2026-12-06T08:30:19+00:00",
   "leagueId": "kleague",
   "a": "kleague:전북",
   "b": "kleague:인천",
@@ -5115,7 +5115,7 @@
  },
  {
   "id": "5YfrSsYUuG4",
-  "published": "2026-12-06T08:30:15Z",
+  "published": "2026-12-06T08:30:15+00:00",
   "leagueId": "kleague",
   "a": "kleague:대전",
   "b": "kleague:울산",
@@ -5128,7 +5128,7 @@
  },
  {
   "id": "aLy4ICgUMFU",
-  "published": "2026-12-06T11:00:40Z",
+  "published": "2026-12-06T11:00:40+00:00",
   "leagueId": "kleague",
   "a": "kleague:전북",
   "b": "kleague:인천",
@@ -5141,7 +5141,7 @@
  },
  {
   "id": "DDowtt3m_fs",
-  "published": "2026-12-06T11:00:22Z",
+  "published": "2026-12-06T11:00:22+00:00",
   "leagueId": "kleague",
   "a": "kleague:강원",
   "b": "kleague:서울",
@@ -5154,7 +5154,7 @@
  },
  {
   "id": "1kdXjuuXR8k",
-  "published": "2026-12-06T11:00:00Z",
+  "published": "2026-12-06T11:00:00+00:00",
   "leagueId": "kleague",
   "a": "kleague:대전",
   "b": "kleague:울산",
@@ -5167,7 +5167,7 @@
  },
  {
   "id": "hkBnnMRyRNg",
-  "published": "2026-12-06T13:00:25Z",
+  "published": "2026-12-06T13:00:25+00:00",
   "leagueId": "kbl",
   "a": "kbl-kt",
   "b": "kbl-kcc",
@@ -5180,7 +5180,7 @@
  },
  {
   "id": "rmKGwQUg660",
-  "published": "2026-12-06T13:00:09Z",
+  "published": "2026-12-06T13:00:09+00:00",
   "leagueId": "kbl",
   "a": "kbl-kogas",
   "b": "kbl-samsung",
@@ -5193,7 +5193,7 @@
  },
  {
   "id": "827zLHPclSs",
-  "published": "2026-12-06T15:30:00Z",
+  "published": "2026-12-06T15:30:00+00:00",
   "leagueId": "kbl",
   "a": "kbl-db",
   "b": "kbl-mobis",
@@ -5206,7 +5206,7 @@
  },
  {
   "id": "DZqUacu50Gk",
-  "published": "2026-12-06T20:00:07Z",
+  "published": "2026-12-06T20:00:07+00:00",
   "leagueId": "epl",
   "a": "epl:뉴캐슬",
   "b": "epl:선덜랜드",
@@ -5219,7 +5219,7 @@
  },
  {
   "id": "2Idz17R43pE",
-  "published": "2026-12-06T20:15:38Z",
+  "published": "2026-12-06T20:15:38+00:00",
   "leagueId": "laliga",
   "a": "laliga:아틀레틱",
   "b": "laliga:레알 마드리드",
@@ -5232,7 +5232,7 @@
  },
  {
   "id": "bgrQXSx6xnc",
-  "published": "2026-12-06T22:00:18Z",
+  "published": "2026-12-06T22:00:18+00:00",
   "leagueId": "epl",
   "a": "epl:토트넘",
   "b": "epl:아스날",

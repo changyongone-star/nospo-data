@@ -541,19 +541,6 @@
   "emb": true
  },
  {
-  "id": "e-IgLRfGuIo",
-  "published": "2026-11-07T23:33:44Z",
-  "leagueId": "laliga",
-  "a": "laliga:발렌시아",
-  "b": "laliga:레알 마드리드",
-  "unit": "single",
-  "n": null,
-  "stage": "12R",
-  "event": "라리가",
-  "quality": 1,
-  "emb": true
- },
- {
   "id": "2OZwNHo0o3Y",
   "published": "2026-11-10T02:38:45Z",
   "leagueId": "nba",

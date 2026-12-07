@@ -5233,5 +5233,19 @@
   "event": "라리가",
   "quality": 1,
   "emb": true
+ },
+ {
+  "id": "wD-rWbh9NO8",
+  "published": "2026-12-07T01:56:44+00:00",
+  "leagueId": "nba",
+  "a": "nba-mil",
+  "b": "nba-uta",
+  "unit": "single",
+  "n": null,
+  "stage": "",
+  "event": "NBA",
+  "dateStr": "2026/12/6",
+  "quality": 1,
+  "emb": false
  }
 ]

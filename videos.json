@@ -670,34 +670,6 @@
   "emb": false
  },
  {
-  "id": "urZbyAoCBNU",
-  "published": "2026-11-07T03:58:35Z",
-  "leagueId": "nba",
-  "a": "nba-okc",
-  "b": "nba-mem",
-  "unit": "single",
-  "n": null,
-  "stage": "NBA컵",
-  "event": "NBA",
-  "dateStr": "2026/11/6",
-  "quality": 1,
-  "emb": false
- },
- {
-  "id": "A_4SYcSbEbQ",
-  "published": "2026-11-07T03:56:44Z",
-  "leagueId": "nba",
-  "a": "nba-tor",
-  "b": "nba-mil",
-  "unit": "single",
-  "n": null,
-  "stage": "NBA컵",
-  "event": "NBA",
-  "dateStr": "2026/11/6",
-  "quality": 1,
-  "emb": false
- },
- {
   "id": "dY-RkRu3MpA",
   "published": "2026-11-09T04:58:20Z",
   "leagueId": "nba",

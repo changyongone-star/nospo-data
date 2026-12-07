@@ -600,20 +600,6 @@
   "emb": false
  },
  {
-  "id": "YEe4-NOi--4",
-  "published": "2026-11-07T07:59:41Z",
-  "leagueId": "nba",
-  "a": "nba-por",
-  "b": "nba-lal",
-  "unit": "single",
-  "n": null,
-  "stage": "NBA컵",
-  "event": "NBA",
-  "dateStr": "2026/11/6",
-  "quality": 2,
-  "emb": true
- },
- {
   "id": "dY-RkRu3MpA",
   "published": "2026-11-09T04:58:20Z",
   "leagueId": "nba",

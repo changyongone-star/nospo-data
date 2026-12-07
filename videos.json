@@ -726,20 +726,6 @@
   "emb": false
  },
  {
-  "id": "V0JGW8-fCAw",
-  "published": "2026-11-07T02:50:44Z",
-  "leagueId": "nba",
-  "a": "nba-bos",
-  "b": "nba-cha",
-  "unit": "single",
-  "n": null,
-  "stage": "NBA컵",
-  "event": "NBA",
-  "dateStr": "2026/11/6",
-  "quality": 1,
-  "emb": false
- },
- {
   "id": "dY-RkRu3MpA",
   "published": "2026-11-09T04:58:20Z",
   "leagueId": "nba",
@@ -5230,6 +5216,20 @@
   "leagueId": "nba",
   "a": "nba-orl",
   "b": "nba-cle",
+  "unit": "single",
+  "n": null,
+  "stage": "",
+  "event": "NBA",
+  "dateStr": "2026/12/6",
+  "quality": 1,
+  "emb": false
+ },
+ {
+  "id": "tLZRkWccOa4",
+  "published": "2026-12-07T02:56:45+00:00",
+  "leagueId": "nba",
+  "a": "nba-lac",
+  "b": "nba-min",
   "unit": "single",
   "n": null,
   "stage": "",

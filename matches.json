@@ -1654,28 +1654,12 @@
   "league": "월즈 녹아웃 8강",
   "teamA": "t1",
   "teamB": "kc",
-  "bestOf": 5,
+  "bestOf": 1,
   "ready": true,
   "sets": [
    {
     "setNo": 1,
-    "videoId": null
-   },
-   {
-    "setNo": 2,
-    "videoId": null
-   },
-   {
-    "setNo": 3,
-    "videoId": null
-   },
-   {
-    "setNo": 4,
-    "videoId": "FmtnVnrbeAE"
-   },
-   {
-    "setNo": 5,
-    "videoId": null
+    "videoId": "q08cYDauM2k"
    }
   ]
  },

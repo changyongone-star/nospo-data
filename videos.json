@@ -52,58 +52,6 @@
   "emb": true
  },
  {
-  "id": "jFCudzPl4zU",
-  "published": "2026-11-08T11:01:15Z",
-  "leagueId": "kleague",
-  "a": "kleague:강원",
-  "b": "kleague:전북",
-  "unit": "single",
-  "n": null,
-  "stage": "35R",
-  "event": "K리그1",
-  "quality": 1,
-  "emb": true
- },
- {
-  "id": "kwd8F1vIlpo",
-  "published": "2026-11-08T11:01:15Z",
-  "leagueId": "kleague",
-  "a": "kleague:부천",
-  "b": "kleague:포항",
-  "unit": "single",
-  "n": null,
-  "stage": "35R",
-  "event": "K리그1",
-  "quality": 1,
-  "emb": true
- },
- {
-  "id": "p5jZi9U1qY8",
-  "published": "2026-11-08T11:00:36Z",
-  "leagueId": "kleague",
-  "a": "kleague:대전",
-  "b": "kleague:인천",
-  "unit": "single",
-  "n": null,
-  "stage": "35R",
-  "event": "K리그1",
-  "quality": 2,
-  "emb": true
- },
- {
-  "id": "NQpW7xN8nGk",
-  "published": "2026-11-08T11:00:05Z",
-  "leagueId": "kleague",
-  "a": "kleague:서울",
-  "b": "kleague:울산",
-  "unit": "single",
-  "n": null,
-  "stage": "35R",
-  "event": "K리그1",
-  "quality": 2,
-  "emb": true
- },
- {
   "id": "KfWS93mUjqE",
   "published": "2026-11-08T15:30:06Z",
   "leagueId": "kbl",

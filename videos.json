@@ -53,20 +53,6 @@
   "emb": false
  },
  {
-  "id": "nUVK3PN4f8s",
-  "published": "2026-11-08T06:08:47Z",
-  "leagueId": "nba",
-  "a": "nba-nyk",
-  "b": "nba-cle",
-  "unit": "single",
-  "n": null,
-  "stage": "",
-  "event": "NBA",
-  "dateStr": "2026/11/7",
-  "quality": 2,
-  "emb": false
- },
- {
   "id": "bE1PcwB0c5A",
   "published": "2026-11-08T13:00:25Z",
   "leagueId": "kbl",

@@ -1,18 +1,5 @@
 [
  {
-  "id": "_s3D0lcTo0U",
-  "published": "2026-11-08T22:00:32Z",
-  "leagueId": "epl",
-  "a": "epl:맨유",
-  "b": "epl:아스톤 빌라",
-  "unit": "single",
-  "n": null,
-  "stage": "10R",
-  "event": "프리미어리그",
-  "quality": 1,
-  "emb": true
- },
- {
   "id": "dIKGNynTfpo",
   "published": "2026-11-08T23:13:14+00:00",
   "leagueId": "lol",

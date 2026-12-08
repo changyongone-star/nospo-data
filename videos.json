@@ -1,18 +1,5 @@
 [
  {
-  "id": "H8ydwy0nGOI",
-  "published": "2026-11-08T08:25:13Z",
-  "leagueId": "kbo",
-  "a": "kbo-kt",
-  "b": "kbo-samsung",
-  "unit": "game",
-  "n": 5,
-  "stage": "한국시리즈",
-  "event": "2026 신한 SOL KBO 한국시리즈",
-  "dateStr": "11/8",
-  "emb": true
- },
- {
   "id": "D82TPs-fqR4",
   "published": "2026-11-08T08:30:26Z",
   "leagueId": "kleague",

@@ -1,29 +1,5 @@
 [
  {
-  "id": "FTARtMIcEUQ",
-  "published": "2026-11-08T01:19:45Z",
-  "leagueId": "lol",
-  "a": "gen",
-  "b": "ig",
-  "unit": "match",
-  "n": null,
-  "stage": "녹아웃 4강 Day5",
-  "event": "2026 월드 챔피언십",
-  "emb": true
- },
- {
-  "id": "sYUfJCKB6PY",
-  "published": "2026-11-08T01:13:43Z",
-  "leagueId": "lol",
-  "a": "gen",
-  "b": "ig",
-  "unit": "game",
-  "n": 3,
-  "stage": "녹아웃 4강 Day5",
-  "event": "2026 월드 챔피언십",
-  "emb": true
- },
- {
   "id": "H8ydwy0nGOI",
   "published": "2026-11-08T08:25:13Z",
   "leagueId": "kbo",

@@ -81,34 +81,6 @@
   "emb": false
  },
  {
-  "id": "4ssDccjpiPU",
-  "published": "2026-11-08T04:51:30Z",
-  "leagueId": "nba",
-  "a": "nba-orl",
-  "b": "nba-gsw",
-  "unit": "single",
-  "n": null,
-  "stage": "",
-  "event": "NBA",
-  "dateStr": "2026/11/7",
-  "quality": 1,
-  "emb": false
- },
- {
-  "id": "LTm7IPWNZYU",
-  "published": "2026-11-08T04:45:52Z",
-  "leagueId": "nba",
-  "a": "nba-hou",
-  "b": "nba-phx",
-  "unit": "single",
-  "n": null,
-  "stage": "",
-  "event": "NBA",
-  "dateStr": "2026/11/7",
-  "quality": 1,
-  "emb": false
- },
- {
   "id": "bE1PcwB0c5A",
   "published": "2026-11-08T13:00:25Z",
   "leagueId": "kbl",

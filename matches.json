@@ -80,6 +80,38 @@
   ]
  },
  {
+  "matchId": "m-b737a075dc",
+  "leagueId": "nba",
+  "date": "2026-12-07",
+  "league": "NBA",
+  "teamA": "nba-cha",
+  "teamB": "nba-tor",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "NUVnotJMeCg"
+   }
+  ]
+ },
+ {
+  "matchId": "m-649616f316",
+  "leagueId": "nba",
+  "date": "2026-12-07",
+  "league": "NBA",
+  "teamA": "nba-gsw",
+  "teamB": "nba-nop",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "xmf61JaGyfk"
+   }
+  ]
+ },
+ {
   "matchId": "m-e84ca622be",
   "leagueId": "epl",
   "date": "2026-12-06",

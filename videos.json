@@ -1,17 +1,5 @@
 [
  {
-  "id": "dIKGNynTfpo",
-  "published": "2026-11-08T23:13:14+00:00",
-  "leagueId": "lol",
-  "a": "blg",
-  "b": "t1",
-  "unit": "game",
-  "n": 1,
-  "stage": "녹아웃 4강 Day6",
-  "event": "2026 월드 챔피언십",
-  "emb": true
- },
- {
   "id": "-ci-Ursh0XQ",
   "published": "2026-11-09T00:02:34+00:00",
   "leagueId": "lol",
@@ -65,20 +53,6 @@
   "leagueId": "nba",
   "a": "nba-lal",
   "b": "nba-det",
-  "unit": "single",
-  "n": null,
-  "stage": "",
-  "event": "NBA",
-  "dateStr": "2026/11/8",
-  "quality": 1,
-  "emb": false
- },
- {
-  "id": "5n83r-MESag",
-  "published": "2026-11-08T23:14:58Z",
-  "leagueId": "nba",
-  "a": "nba-phi",
-  "b": "nba-chi",
   "unit": "single",
   "n": null,
   "stage": "",

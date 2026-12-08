@@ -4948,5 +4948,19 @@
   "event": "2026-27 KCC 프로농구",
   "dateStr": "12/7",
   "emb": true
+ },
+ {
+  "id": "oguARreBiiw",
+  "published": "2026-12-08T02:46:45+00:00",
+  "leagueId": "nba",
+  "a": "nba-mia",
+  "b": "nba-ind",
+  "unit": "single",
+  "n": null,
+  "stage": "",
+  "event": "NBA",
+  "dateStr": "2026/12/7",
+  "quality": 1,
+  "emb": false
  }
 ]

@@ -4581,5 +4581,19 @@
   "dateStr": "2026/12/8",
   "quality": 1,
   "emb": false
+ },
+ {
+  "id": "XFXKAYDZ2ZQ",
+  "published": "2026-12-09T05:24:04+00:00",
+  "leagueId": "nba",
+  "a": "nba-bos",
+  "b": "nba-atl",
+  "unit": "single",
+  "n": null,
+  "stage": "NBA컵",
+  "event": "NBA",
+  "dateStr": "2026/12/8",
+  "quality": 2,
+  "emb": false
  }
 ]

@@ -4570,7 +4570,7 @@
  },
  {
   "id": "QxaZorP2dpg",
-  "published": "2026-12-09T02:52:06Z",
+  "published": "2026-12-09T02:52:06+00:00",
   "leagueId": "nba",
   "a": "nba-bos",
   "b": "nba-atl",
@@ -4584,7 +4584,7 @@
  },
  {
   "id": "XFXKAYDZ2ZQ",
-  "published": "2026-12-09T05:24:04Z",
+  "published": "2026-12-09T05:24:04+00:00",
   "leagueId": "nba",
   "a": "nba-bos",
   "b": "nba-atl",
@@ -4598,7 +4598,7 @@
  },
  {
   "id": "HBWn3zu58jo",
-  "published": "2026-12-09T05:40:10Z",
+  "published": "2026-12-09T05:40:10+00:00",
   "leagueId": "nba",
   "a": "nba-sas",
   "b": "nba-mem",

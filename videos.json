@@ -1,19 +1,5 @@
 [
  {
-  "id": "fZRq0ZJQa2I",
-  "published": "2026-11-10T04:48:00Z",
-  "leagueId": "nba",
-  "a": "nba-sas",
-  "b": "nba-phx",
-  "unit": "single",
-  "n": null,
-  "stage": "",
-  "event": "NBA",
-  "dateStr": "2026/11/9",
-  "quality": 1,
-  "emb": false
- },
- {
   "id": "HUaf_y2R-Jw",
   "published": "2026-11-10T05:35:41Z",
   "leagueId": "nba",

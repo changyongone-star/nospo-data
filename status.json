@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-10T20:06:11.044Z",
+ "checkedAt": "2026-12-10T21:27:17.202Z",
  "matches": 156,
  "latestByLeague": {
   "kbl": "2026-12-10",
@@ -28,7 +28,7 @@
   },
   "NBA": {
    "parsed": 4,
-   "apiParsed": 20,
+   "apiParsed": 19,
    "apiAdded": 0
   }
  }

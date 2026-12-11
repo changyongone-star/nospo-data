@@ -16,22 +16,6 @@
   ]
  },
  {
-  "matchId": "m-d11103762b",
-  "leagueId": "nba",
-  "date": "2026-12-10",
-  "league": "NBA",
-  "teamA": "nba-ind",
-  "teamB": "nba-was",
-  "bestOf": 1,
-  "ready": true,
-  "sets": [
-   {
-    "setNo": 1,
-    "videoId": "bj3-4vrlY3g"
-   }
-  ]
- },
- {
   "matchId": "m-a80c14164a",
   "leagueId": "kbl",
   "date": "2026-12-09",

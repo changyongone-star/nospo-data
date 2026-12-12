@@ -1,19 +1,5 @@
 [
  {
-  "id": "w9Q2PnDigKg",
-  "published": "2026-11-12T05:03:01Z",
-  "leagueId": "nba",
-  "a": "nba-orl",
-  "b": "nba-uta",
-  "unit": "single",
-  "n": null,
-  "stage": "",
-  "event": "NBA",
-  "dateStr": "2026/11/11",
-  "quality": 1,
-  "emb": false
- },
- {
   "id": "H5Fp_le80mw",
   "published": "2026-11-12T05:31:37Z",
   "leagueId": "nba",
@@ -332,7 +318,7 @@
  },
  {
   "id": "j4UP9fVpZsA",
-  "published": "2026-11-14T21:30:00Z",
+  "published": "2026-11-14T21:30:00+00:00",
   "leagueId": "lol",
   "a": "gen",
   "b": "blg",
@@ -344,7 +330,7 @@
  },
  {
   "id": "PKf7Dzxeshs",
-  "published": "2026-11-14T22:52:25Z",
+  "published": "2026-11-14T22:52:25+00:00",
   "leagueId": "lol",
   "a": "gen",
   "b": "blg",
@@ -356,7 +342,7 @@
  },
  {
   "id": "-_AagknPhzM",
-  "published": "2026-11-14T23:38:24Z",
+  "published": "2026-11-14T23:38:24+00:00",
   "leagueId": "lol",
   "a": "gen",
   "b": "blg",
@@ -368,7 +354,7 @@
  },
  {
   "id": "huFH_r9JjPA",
-  "published": "2026-11-15T00:30:00Z",
+  "published": "2026-11-15T00:30:00+00:00",
   "leagueId": "lol",
   "a": "gen",
   "b": "blg",
@@ -380,7 +366,7 @@
  },
  {
   "id": "qhldObL8zpY",
-  "published": "2026-11-15T00:50:58Z",
+  "published": "2026-11-15T00:50:58+00:00",
   "leagueId": "lol",
   "a": "gen",
   "b": "blg",

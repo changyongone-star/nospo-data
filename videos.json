@@ -3497,7 +3497,7 @@
  },
  {
   "id": "4-1kJER_ka8",
-  "published": "2026-12-04T18:00:37Z",
+  "published": "2026-12-04T18:00:37+00:00",
   "leagueId": "kbl",
   "a": "kbl-kcc",
   "b": "kbl-samsung",
@@ -3510,7 +3510,7 @@
  },
  {
   "id": "DkhuMHCMraE",
-  "published": "2026-12-04T18:00:37Z",
+  "published": "2026-12-04T18:00:37+00:00",
   "leagueId": "kbl",
   "a": "kbl-kt",
   "b": "kbl-mobis",
@@ -3657,7 +3657,7 @@
  },
  {
   "id": "NFXw2WUOK1o",
-  "published": "2026-12-05T13:00:14Z",
+  "published": "2026-12-05T13:00:14+00:00",
   "leagueId": "kbl",
   "a": "kbl-sono",
   "b": "kbl-kgc",
@@ -3670,7 +3670,7 @@
  },
  {
   "id": "FoDarDT6ves",
-  "published": "2026-12-05T13:00:11Z",
+  "published": "2026-12-05T13:00:11+00:00",
   "leagueId": "kbl",
   "a": "kbl-lg",
   "b": "kbl-kogas",

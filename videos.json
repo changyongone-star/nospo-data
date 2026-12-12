@@ -4480,5 +4480,18 @@
   "event": "2026-27 KCC 프로농구",
   "dateStr": "12/12",
   "emb": true
+ },
+ {
+  "id": "65yeHRAipQE",
+  "published": "2026-12-12T21:00:10+00:00",
+  "leagueId": "epl",
+  "a": "epl:리버풀",
+  "b": "epl:리즈",
+  "unit": "single",
+  "n": null,
+  "stage": "15R",
+  "event": "프리미어리그",
+  "quality": 1,
+  "emb": true
  }
 ]

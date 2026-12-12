@@ -4493,5 +4493,31 @@
   "event": "프리미어리그",
   "quality": 1,
   "emb": true
+ },
+ {
+  "id": "V6a-hh6L2o4",
+  "published": "2026-12-12T22:00:37+00:00",
+  "leagueId": "epl",
+  "a": "epl:맨시티",
+  "b": "epl:첼시",
+  "unit": "single",
+  "n": null,
+  "stage": "15R",
+  "event": "프리미어리그",
+  "quality": 1,
+  "emb": true
+ },
+ {
+  "id": "J9Yd2VOqWEM",
+  "published": "2026-12-12T22:00:33+00:00",
+  "leagueId": "laliga",
+  "a": "laliga:말라가",
+  "b": "laliga:바르셀로나",
+  "unit": "single",
+  "n": null,
+  "stage": "16R",
+  "event": "라리가",
+  "quality": 1,
+  "emb": true
  }
 ]

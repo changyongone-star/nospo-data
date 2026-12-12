@@ -4454,5 +4454,31 @@
   "event": "NBA",
   "quality": 2,
   "emb": false
+ },
+ {
+  "id": "5nnQraR_SF4",
+  "published": "2026-12-12T13:00:39+00:00",
+  "leagueId": "kbl",
+  "a": "kbl-kgc",
+  "b": "kbl-sono",
+  "unit": "single",
+  "n": null,
+  "stage": "",
+  "event": "2026-27 KCC 프로농구",
+  "dateStr": "12/12",
+  "emb": true
+ },
+ {
+  "id": "4T2z5oopQBg",
+  "published": "2026-12-12T13:00:15+00:00",
+  "leagueId": "kbl",
+  "a": "kbl-lg",
+  "b": "kbl-mobis",
+  "unit": "single",
+  "n": null,
+  "stage": "",
+  "event": "2026-27 KCC 프로농구",
+  "dateStr": "12/12",
+  "emb": true
  }
 ]

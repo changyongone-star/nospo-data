@@ -4614,5 +4614,18 @@
   "event": "라리가",
   "quality": 1,
   "emb": true
+ },
+ {
+  "id": "PoFlXmGhiKY",
+  "published": "2026-12-13T20:00:12+00:00",
+  "leagueId": "epl",
+  "a": "epl:아스날",
+  "b": "epl:본머스",
+  "unit": "single",
+  "n": null,
+  "stage": "15R",
+  "event": "프리미어리그",
+  "quality": 1,
+  "emb": true
  }
 ]

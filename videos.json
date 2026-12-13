@@ -4575,5 +4575,31 @@
   "dateStr": "2026/12/12",
   "quality": 1,
   "emb": false
+ },
+ {
+  "id": "9OeC1fvrQZU",
+  "published": "2026-12-13T13:00:36+00:00",
+  "leagueId": "kbl",
+  "a": "kbl-mobis",
+  "b": "kbl-kt",
+  "unit": "single",
+  "n": null,
+  "stage": "",
+  "event": "2026-27 KCC 프로농구",
+  "dateStr": "12/13",
+  "emb": true
+ },
+ {
+  "id": "UQv0Hku3ILM",
+  "published": "2026-12-13T13:00:05+00:00",
+  "leagueId": "kbl",
+  "a": "kbl-sk",
+  "b": "kbl-kgc",
+  "unit": "single",
+  "n": null,
+  "stage": "",
+  "event": "2026-27 KCC 프로농구",
+  "dateStr": "12/13",
+  "emb": true
  }
 ]

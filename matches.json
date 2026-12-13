@@ -80,6 +80,22 @@
   ]
  },
  {
+  "matchId": "m-60a279d29c",
+  "leagueId": "kbl",
+  "date": "2026-12-13",
+  "league": "KBL",
+  "teamA": "kbl-kcc",
+  "teamB": "kbl-kogas",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "ZcgDJLm0VUI"
+   }
+  ]
+ },
+ {
   "matchId": "m-1a4700ca2b",
   "leagueId": "kbl",
   "date": "2026-12-12",

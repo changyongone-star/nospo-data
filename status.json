@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-13T07:39:56.589Z",
+ "checkedAt": "2026-12-13T09:01:00.917Z",
  "matches": 163,
  "latestByLeague": {
   "epl": "2026-12-13",
@@ -12,22 +12,22 @@
  },
  "sources": {
   "LCK": {
-   "parsed": 28,
+   "parsed": 10,
    "apiParsed": 28,
-   "apiAdded": 0
+   "apiAdded": 18
   },
   "TVING SPORTS": {
-   "parsed": 9,
+   "parsed": 14,
    "apiParsed": 36,
    "apiAdded": 6
   },
   "쿠팡플레이 스포츠": {
-   "parsed": 3,
+   "parsed": 2,
    "apiParsed": 3,
    "apiAdded": 0
   },
   "NBA": {
-   "parsed": 7,
+   "parsed": 8,
    "apiParsed": 24,
    "apiAdded": 0
   }

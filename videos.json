@@ -4680,5 +4680,19 @@
   "event": "프리미어리그",
   "quality": 1,
   "emb": true
+ },
+ {
+  "id": "BR3-PHbyNZw",
+  "published": "2026-12-13T23:26:51+00:00",
+  "leagueId": "nba",
+  "a": "nba-tor",
+  "b": "nba-okc",
+  "unit": "single",
+  "n": null,
+  "stage": "",
+  "event": "NBA",
+  "dateStr": "2026/12/13",
+  "quality": 1,
+  "emb": false
  }
 ]

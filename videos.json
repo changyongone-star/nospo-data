@@ -4562,5 +4562,18 @@
   "event": "2026-27 KCC 프로농구",
   "dateStr": "12/14",
   "emb": true
+ },
+ {
+  "id": "apfWiGbNeV4",
+  "published": "2026-12-14T23:49:34+00:00",
+  "leagueId": "epl",
+  "a": "epl:헐 시티",
+  "b": "epl:토트넘",
+  "unit": "single",
+  "n": null,
+  "stage": "15R",
+  "event": "프리미어리그",
+  "quality": 1,
+  "emb": true
  }
 ]

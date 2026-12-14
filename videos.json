@@ -4694,5 +4694,19 @@
   "dateStr": "2026/12/13",
   "quality": 1,
   "emb": false
+ },
+ {
+  "id": "r3zQfBB24wA",
+  "published": "2026-12-14T01:00:50+00:00",
+  "leagueId": "nba",
+  "a": "nba-det",
+  "b": "nba-ind",
+  "unit": "single",
+  "n": null,
+  "stage": "",
+  "event": "NBA",
+  "dateStr": "2026/12/13",
+  "quality": 1,
+  "emb": false
  }
 ]

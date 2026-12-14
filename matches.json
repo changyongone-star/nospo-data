@@ -64,6 +64,22 @@
   ]
  },
  {
+  "matchId": "m-4bfd38c951",
+  "leagueId": "kbl",
+  "date": "2026-12-14",
+  "league": "KBL",
+  "teamA": "kbl-lg",
+  "teamB": "kbl-samsung",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "sL0SVul09xQ"
+   }
+  ]
+ },
+ {
   "matchId": "m-bc01e866a9",
   "leagueId": "epl",
   "date": "2026-12-13",

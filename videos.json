@@ -4506,7 +4506,7 @@
  },
  {
   "id": "GBYbx7aoDhI",
-  "published": "2026-12-13T18:28:54+00:00",
+  "published": "2026-12-13T18:28:54Z",
   "leagueId": "laliga",
   "a": "laliga:AT. 마드리드",
   "b": "laliga:발렌시아",
@@ -4519,7 +4519,7 @@
  },
  {
   "id": "PoFlXmGhiKY",
-  "published": "2026-12-13T20:00:12+00:00",
+  "published": "2026-12-13T20:00:12Z",
   "leagueId": "epl",
   "a": "epl:아스날",
   "b": "epl:본머스",
@@ -4532,7 +4532,7 @@
  },
  {
   "id": "IjxgrQUx6xc",
-  "published": "2026-12-13T23:04:53+00:00",
+  "published": "2026-12-13T23:04:53Z",
   "leagueId": "laliga",
   "a": "laliga:레알 마드리드",
   "b": "laliga:오사수나",
@@ -4572,7 +4572,7 @@
  },
  {
   "id": "mrSm1yN4-wo",
-  "published": "2026-12-13T23:20:29+00:00",
+  "published": "2026-12-13T23:20:29Z",
   "leagueId": "epl",
   "a": "epl:크리스탈 팰리스",
   "b": "epl:맨유",

@@ -4526,7 +4526,7 @@
  },
  {
   "id": "sSw6NZKoLe0",
-  "published": "2026-12-15T03:42:59Z",
+  "published": "2026-12-15T03:42:59+00:00",
   "leagueId": "nba",
   "a": "nba-mil",
   "b": "nba-dal",
@@ -4540,7 +4540,7 @@
  },
  {
   "id": "zj0XlZUZNdk",
-  "published": "2026-12-15T03:53:16Z",
+  "published": "2026-12-15T03:53:16+00:00",
   "leagueId": "nba",
   "a": "nba-mia",
   "b": "nba-chi",
@@ -4554,7 +4554,7 @@
  },
  {
   "id": "6IaLF_36zWU",
-  "published": "2026-12-15T04:14:49Z",
+  "published": "2026-12-15T04:14:49+00:00",
   "leagueId": "nba",
   "a": "nba-nyk",
   "b": "nba-hou",
@@ -4568,7 +4568,7 @@
  },
  {
   "id": "2-a9nkQI-Co",
-  "published": "2026-12-15T04:10:21Z",
+  "published": "2026-12-15T04:10:21+00:00",
   "leagueId": "nba",
   "a": "nba-gsw",
   "b": "nba-mem",
@@ -4582,7 +4582,7 @@
  },
  {
   "id": "c2tB-88kGOI",
-  "published": "2026-12-15T04:49:15Z",
+  "published": "2026-12-15T04:49:15+00:00",
   "leagueId": "nba",
   "a": "nba-atl",
   "b": "nba-phx",
@@ -4596,7 +4596,7 @@
  },
  {
   "id": "bMEBRLfAhIA",
-  "published": "2026-12-15T04:36:28Z",
+  "published": "2026-12-15T04:36:28+00:00",
   "leagueId": "nba",
   "a": "nba-min",
   "b": "nba-uta",

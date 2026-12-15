@@ -16,6 +16,22 @@
   ]
  },
  {
+  "matchId": "m-4a524a0c05",
+  "leagueId": "kbl",
+  "date": "2026-12-15",
+  "league": "KBL",
+  "teamA": "kbl-kt",
+  "teamB": "kbl-sk",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "rbVYzqbZQD4"
+   }
+  ]
+ },
+ {
   "matchId": "m-13916c5703",
   "leagueId": "laliga",
   "date": "2026-12-14",

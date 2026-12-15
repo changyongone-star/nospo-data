@@ -4321,7 +4321,7 @@
  },
  {
   "id": "IjxgrQUx6xc",
-  "published": "2026-12-13T23:04:53+00:00",
+  "published": "2026-12-13T23:04:53Z",
   "leagueId": "laliga",
   "a": "laliga:레알 마드리드",
   "b": "laliga:오사수나",
@@ -4361,7 +4361,7 @@
  },
  {
   "id": "mrSm1yN4-wo",
-  "published": "2026-12-13T23:20:29+00:00",
+  "published": "2026-12-13T23:20:29Z",
   "leagueId": "epl",
   "a": "epl:크리스탈 팰리스",
   "b": "epl:맨유",
@@ -4471,7 +4471,7 @@
  },
  {
   "id": "apfWiGbNeV4",
-  "published": "2026-12-14T23:49:34+00:00",
+  "published": "2026-12-14T23:49:34Z",
   "leagueId": "epl",
   "a": "epl:헐 시티",
   "b": "epl:토트넘",
@@ -4512,7 +4512,7 @@
  },
  {
   "id": "a2ucG5vLesI",
-  "published": "2026-12-15T03:18:02Z",
+  "published": "2026-12-15T03:18:02+00:00",
   "leagueId": "nba",
   "a": "nba-bkn",
   "b": "nba-det",
@@ -4540,7 +4540,7 @@
  },
  {
   "id": "sSw6NZKoLe0",
-  "published": "2026-12-15T03:42:59Z",
+  "published": "2026-12-15T03:42:59+00:00",
   "leagueId": "nba",
   "a": "nba-mil",
   "b": "nba-dal",
@@ -4554,7 +4554,7 @@
  },
  {
   "id": "zj0XlZUZNdk",
-  "published": "2026-12-15T03:53:16Z",
+  "published": "2026-12-15T03:53:16+00:00",
   "leagueId": "nba",
   "a": "nba-mia",
   "b": "nba-chi",
@@ -4568,7 +4568,7 @@
  },
  {
   "id": "6IaLF_36zWU",
-  "published": "2026-12-15T04:14:49Z",
+  "published": "2026-12-15T04:14:49+00:00",
   "leagueId": "nba",
   "a": "nba-nyk",
   "b": "nba-hou",
@@ -4582,7 +4582,7 @@
  },
  {
   "id": "2-a9nkQI-Co",
-  "published": "2026-12-15T04:10:21Z",
+  "published": "2026-12-15T04:10:21+00:00",
   "leagueId": "nba",
   "a": "nba-gsw",
   "b": "nba-mem",
@@ -4610,7 +4610,7 @@
  },
  {
   "id": "bMEBRLfAhIA",
-  "published": "2026-12-15T04:36:28Z",
+  "published": "2026-12-15T04:36:28+00:00",
   "leagueId": "nba",
   "a": "nba-min",
   "b": "nba-uta",

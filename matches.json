@@ -1462,28 +1462,12 @@
   "league": "월즈 결승전",
   "teamA": "gen",
   "teamB": "blg",
-  "bestOf": 5,
+  "bestOf": 1,
   "ready": true,
   "sets": [
    {
     "setNo": 1,
-    "videoId": null
-   },
-   {
-    "setNo": 2,
-    "videoId": null
-   },
-   {
-    "setNo": 3,
-    "videoId": null
-   },
-   {
-    "setNo": 4,
-    "videoId": "huFH_r9JjPA"
-   },
-   {
-    "setNo": 5,
-    "videoId": null
+    "videoId": "qhldObL8zpY"
    }
   ]
  },

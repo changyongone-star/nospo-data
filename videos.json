@@ -4511,5 +4511,47 @@
   "event": "2026-27 KCC 프로농구",
   "dateStr": "12/16",
   "emb": true
+ },
+ {
+  "id": "4UguZeBTmZ0",
+  "published": "2026-12-17T02:43:59+00:00",
+  "leagueId": "nba",
+  "a": "nba-cle",
+  "b": "nba-orl",
+  "unit": "single",
+  "n": null,
+  "stage": "",
+  "event": "NBA",
+  "dateStr": "2026/12/16",
+  "quality": 1,
+  "emb": false
+ },
+ {
+  "id": "62z9oaf2LtE",
+  "published": "2026-12-17T02:41:39+00:00",
+  "leagueId": "nba",
+  "a": "nba-gsw",
+  "b": "nba-ind",
+  "unit": "single",
+  "n": null,
+  "stage": "",
+  "event": "NBA",
+  "dateStr": "2026/12/16",
+  "quality": 1,
+  "emb": false
+ },
+ {
+  "id": "61HFtGpPtgo",
+  "published": "2026-12-17T02:40:07+00:00",
+  "leagueId": "nba",
+  "a": "nba-phx",
+  "b": "nba-det",
+  "unit": "single",
+  "n": null,
+  "stage": "",
+  "event": "NBA",
+  "dateStr": "2026/12/16",
+  "quality": 1,
+  "emb": false
  }
 ]

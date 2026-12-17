@@ -1,19 +1,5 @@
 [
  {
-  "id": "knSpiaN5jZs",
-  "published": "2026-11-17T05:21:08Z",
-  "leagueId": "nba",
-  "a": "nba-hou",
-  "b": "nba-mia",
-  "unit": "single",
-  "n": null,
-  "stage": "",
-  "event": "NBA",
-  "dateStr": "2026/11/16",
-  "quality": 2,
-  "emb": false
- },
- {
   "id": "vNBFJBN70Sg",
   "published": "2026-11-17T18:00:10Z",
   "leagueId": "kbl",

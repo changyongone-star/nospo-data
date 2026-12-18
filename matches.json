@@ -1,5 +1,21 @@
 [
  {
+  "matchId": "m-71d3a19bf8",
+  "leagueId": "kbl",
+  "date": "2026-12-18",
+  "league": "KBL",
+  "teamA": "kbl-samsung",
+  "teamB": "kbl-sono",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "r-RCw8n1T_c"
+   }
+  ]
+ },
+ {
   "matchId": "m-909aa33fa9",
   "leagueId": "kbl",
   "date": "2026-12-17",

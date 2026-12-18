@@ -1,19 +1,5 @@
 [
  {
-  "id": "ZAVq6pBW_DE",
-  "published": "2026-11-18T03:11:14Z",
-  "leagueId": "nba",
-  "a": "nba-nyk",
-  "b": "nba-tor",
-  "unit": "single",
-  "n": null,
-  "stage": "",
-  "event": "NBA",
-  "dateStr": "2026/11/17",
-  "quality": 1,
-  "emb": false
- },
- {
   "id": "ZagtmnXswv4",
   "published": "2026-11-18T03:52:46Z",
   "leagueId": "nba",

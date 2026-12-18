@@ -1,19 +1,5 @@
 [
  {
-  "id": "ZagtmnXswv4",
-  "published": "2026-11-18T03:52:46Z",
-  "leagueId": "nba",
-  "a": "nba-det",
-  "b": "nba-sas",
-  "unit": "single",
-  "n": null,
-  "stage": "",
-  "event": "NBA",
-  "dateStr": "2026/11/17",
-  "quality": 1,
-  "emb": false
- },
- {
   "id": "JXyXV8Hv3So",
   "published": "2026-11-18T03:59:22+00:00",
   "leagueId": "nba",
@@ -4594,6 +4580,20 @@
   "event": "NBA",
   "dateStr": "2026/12/17",
   "quality": 1,
+  "emb": false
+ },
+ {
+  "id": "aRH7DeqXhnE",
+  "published": "2026-12-18T03:54:08+00:00",
+  "leagueId": "nba",
+  "a": "nba-dal",
+  "b": "nba-phi",
+  "unit": "single",
+  "n": null,
+  "stage": "",
+  "event": "NBA",
+  "dateStr": "2026/12/17",
+  "quality": 2,
   "emb": false
  }
 ]

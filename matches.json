@@ -32,6 +32,22 @@
   ]
  },
  {
+  "matchId": "m-fa921b6d13",
+  "leagueId": "laliga",
+  "date": "2026-12-20",
+  "league": "라리가 17R",
+  "teamA": "laliga:레알 소시에다드",
+  "teamB": "laliga:바르셀로나",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "7pjb91HCIe0"
+   }
+  ]
+ },
+ {
   "matchId": "m-44d3670843",
   "leagueId": "kbl",
   "date": "2026-12-19",

@@ -4564,5 +4564,18 @@
   "event": "프리미어리그",
   "quality": 1,
   "emb": true
+ },
+ {
+  "id": "7pjb91HCIe0",
+  "published": "2026-12-19T23:05:10+00:00",
+  "leagueId": "laliga",
+  "a": "laliga:바르셀로나",
+  "b": "laliga:레알 소시에다드",
+  "unit": "single",
+  "n": null,
+  "stage": "17R",
+  "event": "라리가",
+  "quality": 1,
+  "emb": true
  }
 ]

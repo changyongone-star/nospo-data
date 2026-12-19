@@ -16,22 +16,6 @@
   ]
  },
  {
-  "matchId": "m-3581136e0b",
-  "leagueId": "nba",
-  "date": "2026-12-18",
-  "league": "NBA",
-  "teamA": "nba-mil",
-  "teamB": "nba-phx",
-  "bestOf": 1,
-  "ready": true,
-  "sets": [
-   {
-    "setNo": 1,
-    "videoId": "zdv4bOtKs5w"
-   }
-  ]
- },
- {
   "matchId": "m-909aa33fa9",
   "leagueId": "kbl",
   "date": "2026-12-17",

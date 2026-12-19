@@ -1,47 +1,5 @@
 [
  {
-  "id": "VydiM2VuElM",
-  "published": "2026-11-19T05:44:28Z",
-  "leagueId": "nba",
-  "a": "nba-uta",
-  "b": "nba-lal",
-  "unit": "single",
-  "n": null,
-  "stage": "",
-  "event": "NBA",
-  "dateStr": "2026/11/18",
-  "quality": 1,
-  "emb": false
- },
- {
-  "id": "HX-mNTYf4x8",
-  "published": "2026-11-19T05:41:24Z",
-  "leagueId": "nba",
-  "a": "nba-bos",
-  "b": "nba-den",
-  "unit": "single",
-  "n": null,
-  "stage": "",
-  "event": "NBA",
-  "dateStr": "2026/11/18",
-  "quality": 1,
-  "emb": false
- },
- {
-  "id": "2IFgffaqgAQ",
-  "published": "2026-11-19T05:41:08Z",
-  "leagueId": "nba",
-  "a": "nba-phi",
-  "b": "nba-orl",
-  "unit": "single",
-  "n": null,
-  "stage": "",
-  "event": "NBA",
-  "dateStr": "2026/11/18",
-  "quality": 2,
-  "emb": false
- },
- {
   "id": "hIZr38K3hvo",
   "published": "2026-11-19T18:00:32Z",
   "leagueId": "kbl",
@@ -3193,7 +3151,7 @@
  },
  {
   "id": "PtFs9K_1M-8",
-  "published": "2026-12-10T18:00:39Z",
+  "published": "2026-12-10T18:00:39+00:00",
   "leagueId": "kbl",
   "a": "kbl-kogas",
   "b": "kbl-db",
@@ -3388,7 +3346,7 @@
  },
  {
   "id": "yhLxsFHBjA0",
-  "published": "2026-12-11T18:00:31Z",
+  "published": "2026-12-11T18:00:31+00:00",
   "leagueId": "kbl",
   "a": "kbl-sk",
   "b": "kbl-kcc",
@@ -3428,7 +3386,7 @@
  },
  {
   "id": "5nnQraR_SF4",
-  "published": "2026-12-12T13:00:39Z",
+  "published": "2026-12-12T13:00:39+00:00",
   "leagueId": "kbl",
   "a": "kbl-kgc",
   "b": "kbl-sono",
@@ -3441,7 +3399,7 @@
  },
  {
   "id": "4T2z5oopQBg",
-  "published": "2026-12-12T13:00:15Z",
+  "published": "2026-12-12T13:00:15+00:00",
   "leagueId": "kbl",
   "a": "kbl-lg",
   "b": "kbl-mobis",
@@ -3454,7 +3412,7 @@
  },
  {
   "id": "SvNX59oh8IY",
-  "published": "2026-12-12T15:30:24Z",
+  "published": "2026-12-12T15:30:24+00:00",
   "leagueId": "kbl",
   "a": "kbl-samsung",
   "b": "kbl-db",
@@ -3632,7 +3590,7 @@
  },
  {
   "id": "9OeC1fvrQZU",
-  "published": "2026-12-13T13:00:36Z",
+  "published": "2026-12-13T13:00:36+00:00",
   "leagueId": "kbl",
   "a": "kbl-mobis",
   "b": "kbl-kt",
@@ -3645,7 +3603,7 @@
  },
  {
   "id": "UQv0Hku3ILM",
-  "published": "2026-12-13T13:00:05Z",
+  "published": "2026-12-13T13:00:05+00:00",
   "leagueId": "kbl",
   "a": "kbl-sk",
   "b": "kbl-kgc",
@@ -3658,7 +3616,7 @@
  },
  {
   "id": "ZcgDJLm0VUI",
-  "published": "2026-12-13T15:30:35Z",
+  "published": "2026-12-13T15:30:35+00:00",
   "leagueId": "kbl",
   "a": "kbl-kcc",
   "b": "kbl-kogas",
@@ -3834,7 +3792,7 @@
  },
  {
   "id": "sL0SVul09xQ",
-  "published": "2026-12-14T18:00:28Z",
+  "published": "2026-12-14T18:00:28+00:00",
   "leagueId": "kbl",
   "a": "kbl-lg",
   "b": "kbl-samsung",
@@ -4042,7 +4000,7 @@
  },
  {
   "id": "rbVYzqbZQD4",
-  "published": "2026-12-15T18:00:15Z",
+  "published": "2026-12-15T18:00:15+00:00",
   "leagueId": "kbl",
   "a": "kbl-sk",
   "b": "kbl-kt",
@@ -4083,7 +4041,7 @@
  },
  {
   "id": "0AB7Twhe6l4",
-  "published": "2026-12-16T18:00:17Z",
+  "published": "2026-12-16T18:00:17+00:00",
   "leagueId": "kbl",
   "a": "kbl-kcc",
   "b": "kbl-kgc",
@@ -4292,7 +4250,7 @@
  },
  {
   "id": "VhnOgfcbxeI",
-  "published": "2026-12-17T18:00:25Z",
+  "published": "2026-12-17T18:00:25+00:00",
   "leagueId": "kbl",
   "a": "kbl-mobis",
   "b": "kbl-db",
@@ -4361,7 +4319,7 @@
  },
  {
   "id": "r-RCw8n1T_c",
-  "published": "2026-12-18T18:00:22Z",
+  "published": "2026-12-18T18:00:22+00:00",
   "leagueId": "kbl",
   "a": "kbl-samsung",
   "b": "kbl-sono",

@@ -16,34 +16,18 @@
   ]
  },
  {
-  "matchId": "m-68cec7a4d9",
+  "matchId": "m-ebb19026fe",
   "leagueId": "nba",
   "date": "2026-12-18",
   "league": "NBA",
-  "teamA": "nba-nop",
-  "teamB": "nba-sac",
+  "teamA": "nba-lal",
+  "teamB": "nba-min",
   "bestOf": 1,
   "ready": true,
   "sets": [
    {
     "setNo": 1,
-    "videoId": "XzUtZmJJd64"
-   }
-  ]
- },
- {
-  "matchId": "m-6f74820fb4",
-  "leagueId": "nba",
-  "date": "2026-12-18",
-  "league": "NBA",
-  "teamA": "nba-chi",
-  "teamB": "nba-sas",
-  "bestOf": 1,
-  "ready": true,
-  "sets": [
-   {
-    "setNo": 1,
-    "videoId": "fDm9HPvflnI"
+    "videoId": "zNBoqQZ6gXI"
    }
   ]
  },

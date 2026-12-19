@@ -4551,5 +4551,18 @@
   "event": "프리미어리그",
   "quality": 1,
   "emb": true
+ },
+ {
+  "id": "AygzgzqnMhk",
+  "published": "2026-12-19T22:00:11+00:00",
+  "leagueId": "epl",
+  "a": "epl:리버풀",
+  "b": "epl:토트넘",
+  "unit": "single",
+  "n": null,
+  "stage": "16R",
+  "event": "프리미어리그",
+  "quality": 1,
+  "emb": true
  }
 ]

@@ -16,6 +16,22 @@
   ]
  },
  {
+  "matchId": "m-65e057021c",
+  "leagueId": "epl",
+  "date": "2026-12-20",
+  "league": "프리미어리그 16R",
+  "teamA": "epl:리버풀",
+  "teamB": "epl:토트넘",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "AygzgzqnMhk"
+   }
+  ]
+ },
+ {
   "matchId": "m-44d3670843",
   "leagueId": "kbl",
   "date": "2026-12-19",

@@ -1,9 +1,9 @@
 {
- "checkedAt": "2026-12-20T21:13:25.470Z",
- "matches": 186,
+ "checkedAt": "2026-12-20T22:34:37.335Z",
+ "matches": 187,
  "latestByLeague": {
   "laliga": "2026-12-21",
-  "epl": "2026-12-20",
+  "epl": "2026-12-21",
   "kbl": "2026-12-20",
   "kleague": "2026-12-06",
   "nba": "2026-12-02",
@@ -23,7 +23,7 @@
   },
   "쿠팡플레이 스포츠": {
    "parsed": 4,
-   "apiParsed": 4,
+   "apiParsed": 5,
    "apiAdded": 0
   },
   "NBA": {

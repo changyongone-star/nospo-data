@@ -64,6 +64,38 @@
   ]
  },
  {
+  "matchId": "m-4a577e2d27",
+  "leagueId": "kbl",
+  "date": "2026-12-20",
+  "league": "KBL",
+  "teamA": "kbl-sk",
+  "teamB": "kbl-sono",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "EEIeiav6WaQ"
+   }
+  ]
+ },
+ {
+  "matchId": "m-4012b6b3b2",
+  "leagueId": "kbl",
+  "date": "2026-12-20",
+  "league": "KBL",
+  "teamA": "kbl-kt",
+  "teamB": "kbl-samsung",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "9E4FqOLHKPk"
+   }
+  ]
+ },
+ {
   "matchId": "m-44d3670843",
   "leagueId": "kbl",
   "date": "2026-12-19",

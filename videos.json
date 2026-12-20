@@ -4642,5 +4642,19 @@
   "event": "프리미어리그",
   "quality": 1,
   "emb": true
+ },
+ {
+  "id": "jPYbnx_U1cU",
+  "published": "2026-12-20T22:51:33+00:00",
+  "leagueId": "nba",
+  "a": "nba-was",
+  "b": "nba-bkn",
+  "unit": "single",
+  "n": null,
+  "stage": "",
+  "event": "NBA",
+  "dateStr": "2026/12/20",
+  "quality": 1,
+  "emb": false
  }
 ]

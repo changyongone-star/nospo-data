@@ -4616,5 +4616,18 @@
   "event": "2026-27 KCC 프로농구",
   "dateStr": "12/20",
   "emb": true
+ },
+ {
+  "id": "POiQX20MZzM",
+  "published": "2026-12-20T21:00:01+00:00",
+  "leagueId": "laliga",
+  "a": "laliga:셀타 비고",
+  "b": "laliga:AT. 마드리드",
+  "unit": "single",
+  "n": null,
+  "stage": "17R",
+  "event": "라리가",
+  "quality": 1,
+  "emb": true
  }
 ]

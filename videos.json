@@ -4629,5 +4629,18 @@
   "event": "라리가",
   "quality": 1,
   "emb": true
+ },
+ {
+  "id": "04VM6RPG1QQ",
+  "published": "2026-12-20T22:00:09+00:00",
+  "leagueId": "epl",
+  "a": "epl:아스날",
+  "b": "epl:맨유",
+  "unit": "single",
+  "n": null,
+  "stage": "16R",
+  "event": "프리미어리그",
+  "quality": 1,
+  "emb": true
  }
 ]

@@ -4535,7 +4535,7 @@
  },
  {
   "id": "POiQX20MZzM",
-  "published": "2026-12-20T21:00:01Z",
+  "published": "2026-12-20T21:00:01+00:00",
   "leagueId": "laliga",
   "a": "laliga:셀타 비고",
   "b": "laliga:AT. 마드리드",
@@ -4548,7 +4548,7 @@
  },
  {
   "id": "04VM6RPG1QQ",
-  "published": "2026-12-20T22:00:09Z",
+  "published": "2026-12-20T22:00:09+00:00",
   "leagueId": "epl",
   "a": "epl:아스날",
   "b": "epl:맨유",

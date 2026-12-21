@@ -42,34 +42,6 @@
   "emb": false
  },
  {
-  "id": "eyq5jc-fKa8",
-  "published": "2026-11-21T03:44:44Z",
-  "leagueId": "nba",
-  "a": "nba-orl",
-  "b": "nba-bkn",
-  "unit": "single",
-  "n": null,
-  "stage": "NBA컵",
-  "event": "NBA",
-  "dateStr": "2026/11/20",
-  "quality": 1,
-  "emb": false
- },
- {
-  "id": "RenNhH3hB5k",
-  "published": "2026-11-21T03:43:53Z",
-  "leagueId": "nba",
-  "a": "nba-ind",
-  "b": "nba-cle",
-  "unit": "single",
-  "n": null,
-  "stage": "NBA컵",
-  "event": "NBA",
-  "dateStr": "2026/11/20",
-  "quality": 1,
-  "emb": false
- },
- {
   "id": "AR4TUrUkkzo",
   "published": "2026-11-21T05:35:54Z",
   "leagueId": "nba",
@@ -4605,7 +4577,7 @@
  },
  {
   "id": "POiQX20MZzM",
-  "published": "2026-12-20T21:00:01+00:00",
+  "published": "2026-12-20T21:00:01Z",
   "leagueId": "laliga",
   "a": "laliga:셀타 비고",
   "b": "laliga:AT. 마드리드",
@@ -4618,7 +4590,7 @@
  },
  {
   "id": "04VM6RPG1QQ",
-  "published": "2026-12-20T22:00:09+00:00",
+  "published": "2026-12-20T22:00:09Z",
   "leagueId": "epl",
   "a": "epl:아스날",
   "b": "epl:맨유",

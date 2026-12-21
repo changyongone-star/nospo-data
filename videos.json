@@ -1,19 +1,5 @@
 [
  {
-  "id": "AR4TUrUkkzo",
-  "published": "2026-11-21T05:35:54Z",
-  "leagueId": "nba",
-  "a": "nba-phx",
-  "b": "nba-uta",
-  "unit": "single",
-  "n": null,
-  "stage": "NBA컵",
-  "event": "NBA",
-  "dateStr": "2026/11/20",
-  "quality": 1,
-  "emb": false
- },
- {
   "id": "UpC7NWUo0Mg",
   "published": "2026-11-21T05:46:38Z",
   "leagueId": "nba",

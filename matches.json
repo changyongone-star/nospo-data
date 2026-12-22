@@ -16,6 +16,22 @@
   ]
  },
  {
+  "matchId": "m-331ae82538",
+  "leagueId": "kbl",
+  "date": "2026-12-22",
+  "league": "KBL",
+  "teamA": "kbl-mobis",
+  "teamB": "kbl-samsung",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "0ToknVmJm_I"
+   }
+  ]
+ },
+ {
   "matchId": "m-d035852246",
   "leagueId": "laliga",
   "date": "2026-12-21",

@@ -4517,5 +4517,18 @@
   "dateStr": "2026/12/21",
   "quality": 2,
   "emb": false
+ },
+ {
+  "id": "0ToknVmJm_I",
+  "published": "2026-12-22T18:00:35+00:00",
+  "leagueId": "kbl",
+  "a": "kbl-samsung",
+  "b": "kbl-mobis",
+  "unit": "single",
+  "n": null,
+  "stage": "",
+  "event": "2026-27 KCC 프로농구",
+  "dateStr": "12/22",
+  "emb": true
  }
 ]

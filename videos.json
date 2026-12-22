@@ -1,18 +1,5 @@
 [
  {
-  "id": "XUbXM7NNhAw",
-  "published": "2026-11-22T22:00:20Z",
-  "leagueId": "epl",
-  "a": "epl:리버풀",
-  "b": "epl:맨유",
-  "unit": "single",
-  "n": null,
-  "stage": "11R",
-  "event": "프리미어리그",
-  "quality": 1,
-  "emb": true
- },
- {
   "id": "Y-e_4Mydvc0",
   "published": "2026-11-22T23:04:32Z",
   "leagueId": "laliga",

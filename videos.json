@@ -4391,7 +4391,7 @@
  },
  {
   "id": "YlalXW6kzJA",
-  "published": "2026-12-22T00:36:57Z",
+  "published": "2026-12-22T00:36:57+00:00",
   "leagueId": "epl",
   "a": "epl:첼시",
   "b": "epl:아스톤 빌라",
@@ -4432,7 +4432,7 @@
  },
  {
   "id": "s0Y8qn3FwAI",
-  "published": "2026-12-22T03:00:46+00:00",
+  "published": "2026-12-22T03:00:46Z",
   "leagueId": "nba",
   "a": "nba-sac",
   "b": "nba-orl",
@@ -4446,7 +4446,7 @@
  },
  {
   "id": "03rIT3C4NYs",
-  "published": "2026-12-22T03:37:03+00:00",
+  "published": "2026-12-22T03:37:03Z",
   "leagueId": "nba",
   "a": "nba-chi",
   "b": "nba-mia",
@@ -4460,7 +4460,7 @@
  },
  {
   "id": "p6weU2YmjWk",
-  "published": "2026-12-22T03:34:06+00:00",
+  "published": "2026-12-22T03:34:06Z",
   "leagueId": "nba",
   "a": "nba-por",
   "b": "nba-bkn",
@@ -4474,7 +4474,7 @@
  },
  {
   "id": "EMZZFmwnOYk",
-  "published": "2026-12-22T03:49:05+00:00",
+  "published": "2026-12-22T03:49:05Z",
   "leagueId": "nba",
   "a": "nba-mem",
   "b": "nba-nop",
@@ -4488,7 +4488,7 @@
  },
  {
   "id": "SnJzZXpCSDE",
-  "published": "2026-12-22T04:07:32+00:00",
+  "published": "2026-12-22T04:07:32Z",
   "leagueId": "nba",
   "a": "nba-mil",
   "b": "nba-sas",
@@ -4502,7 +4502,7 @@
  },
  {
   "id": "4viL6BiV6U8",
-  "published": "2026-12-22T05:16:47+00:00",
+  "published": "2026-12-22T05:16:47Z",
   "leagueId": "nba",
   "a": "nba-phx",
   "b": "nba-min",
@@ -4516,7 +4516,7 @@
  },
  {
   "id": "TWp6Wkz9DtE",
-  "published": "2026-12-22T05:53:21+00:00",
+  "published": "2026-12-22T05:53:21Z",
   "leagueId": "nba",
   "a": "nba-ind",
   "b": "nba-lal",
@@ -4530,7 +4530,7 @@
  },
  {
   "id": "fAbyf-pmx6U",
-  "published": "2026-12-22T06:09:19+00:00",
+  "published": "2026-12-22T06:09:19Z",
   "leagueId": "nba",
   "a": "nba-den",
   "b": "nba-lac",
@@ -4544,7 +4544,7 @@
  },
  {
   "id": "pmrWqsmsuqQ",
-  "published": "2026-12-22T06:00:53+00:00",
+  "published": "2026-12-22T06:00:53Z",
   "leagueId": "nba",
   "a": "nba-chi",
   "b": "nba-mia",
@@ -4558,7 +4558,7 @@
  },
  {
   "id": "8dTDdhEcSnM",
-  "published": "2026-12-22T06:00:49+00:00",
+  "published": "2026-12-22T06:00:49Z",
   "leagueId": "nba",
   "a": "nba-phx",
   "b": "nba-min",

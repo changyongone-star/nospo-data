@@ -1,19 +1,5 @@
 [
  {
-  "id": "wQ8QMIYmWeA",
-  "published": "2026-11-22T23:16:23Z",
-  "leagueId": "nba",
-  "a": "nba-det",
-  "b": "nba-atl",
-  "unit": "single",
-  "n": null,
-  "stage": "",
-  "event": "NBA",
-  "dateStr": "2026/11/22",
-  "quality": 1,
-  "emb": false
- },
- {
   "id": "F8cvs98ZEJ4",
   "published": "2026-11-23T01:34:39Z",
   "leagueId": "nba",

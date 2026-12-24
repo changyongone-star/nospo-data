@@ -16,22 +16,6 @@
   ]
  },
  {
-  "matchId": "m-a8961598de",
-  "leagueId": "nba",
-  "date": "2026-12-23",
-  "league": "NBA",
-  "teamA": "nba-den",
-  "teamB": "nba-lal",
-  "bestOf": 1,
-  "ready": true,
-  "sets": [
-   {
-    "setNo": 1,
-    "videoId": "VMRihtoiFz8"
-   }
-  ]
- },
- {
   "matchId": "m-1597c78ca4",
   "leagueId": "epl",
   "date": "2026-12-22",

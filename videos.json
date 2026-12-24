@@ -4547,5 +4547,18 @@
   "dateStr": "2026/12/23",
   "quality": 1,
   "emb": false
+ },
+ {
+  "id": "0CopAwYrbaU",
+  "published": "2026-12-24T18:00:35+00:00",
+  "leagueId": "kbl",
+  "a": "kbl-kt",
+  "b": "kbl-kgc",
+  "unit": "single",
+  "n": null,
+  "stage": "",
+  "event": "2026-27 KCC 프로농구",
+  "dateStr": "12/24",
+  "emb": true
  }
 ]

@@ -100,10 +100,11 @@ export function parseSpotv(title) {
     const id = (x) => mapTeam('wkbl', WKBL, x.replace(/\s+/g, ''));
     return { leagueId: 'wkbl', a: id(m[1]), b: id(m[2]), unit: 'single', n: null, stage: '', event: '여자프로농구', dateStr: `${m[4]}/${m[5]}` };
   }
-  m = title.match(/^\[\d{2}\/\d{2} (세리에A|UCL)\]\s+(?:(\d+R)\s+)?(.+?) vs (.+?)\s+(풀|\d+분)?\s*하이라이트\s*[｜|ㅣ]\s*SPOTV FOOTBALL$/);
+  // 녹아웃 단계 제목에 단계 이름이 붙으면 팀 이름에 섞이지 않게 따로 뺀다 (예: 16강 1차전, 결승)
+  m = title.match(/^\[\d{2}\/\d{2} (세리에A|UCL)\]\s+(?:(\d+R|(?:녹아웃\s*)?(?:PO|플레이오프|\d+강|준결승|결승)(?:\s*\d차전)?)\s+)?(.+?) vs (.+?)\s+(풀|\d+분)?\s*하이라이트\s*[｜|ㅣ]\s*SPOTV FOOTBALL$/);
   if (!m) return null;
   const leagueId = m[1] === 'UCL' ? 'ucl' : 'seriea';
-  if (leagueId === 'seriea' && !m[2]) return null; // 라운드 없는 세리에A 영상(코파 등)은 제외
+  if (leagueId === 'seriea' && !/^\d+R$/.test(m[2] ?? '')) return null; // 라운드 없는 세리에A 영상(코파 등)은 제외
   return {
     leagueId,
     a: `${leagueId}:${m[3].trim()}`,
@@ -161,7 +162,12 @@ function gameDate(v) {
   let m = s.match(/^(\d{4})\/(\d{1,2})\/(\d{1,2})$/);
   if (m) return `${m[1]}-${m[2].padStart(2, '0')}-${m[3].padStart(2, '0')}`;
   m = s.match(/^(\d{1,2})\/(\d{1,2})$/);
-  if (m) return `${pub.slice(0, 4)}-${m[1].padStart(2, '0')}-${m[2].padStart(2, '0')}`;
+  if (m) {
+    // 연도 없는 날짜: 올린 해로 붙이되, 1월 초에 올라온 12월 경기처럼 미래가 되면 작년으로
+    let y = Number(pub.slice(0, 4));
+    if (`${y}-${m[1].padStart(2, '0')}-${m[2].padStart(2, '0')}` > pub && Number(m[1]) > Number(pub.slice(5, 7)) + 1) y -= 1;
+    return `${y}-${m[1].padStart(2, '0')}-${m[2].padStart(2, '0')}`;
+  }
   return pub;
 }
 
@@ -247,6 +253,7 @@ const leagueLabel = (v) => {
   if (v.leagueId === 'seriea') return `세리에A ${v.stage}`;
   if (v.leagueId === 'wkbl') return 'WKBL';
   // 챔피언스리그: 2~6월 경기는 녹아웃 단계 — 대진만 보여도 앞 단계 결과가 드러나서 사이트가 대진을 가린다 ('녹아웃' 글자로 판단)
+  if (v.leagueId === 'ucl' && v.stage) return `챔피언스리그 녹아웃 ${v.stage.replace(/^녹아웃\s*/, "")}`;
   if (v.leagueId === 'ucl') return [2, 3, 4, 5, 6].includes(Number(kstDate(v.published).slice(5, 7))) ? '챔피언스리그 녹아웃' : '챔피언스리그 리그 페이즈';
   return v.event;
 };

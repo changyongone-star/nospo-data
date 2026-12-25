@@ -48,6 +48,22 @@
   ]
  },
  {
+  "matchId": "m-7e137a1642",
+  "leagueId": "kbl",
+  "date": "2026-12-25",
+  "league": "KBL",
+  "teamA": "kbl-samsung",
+  "teamB": "kbl-sk",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "i0WHS_bpZt0"
+   }
+  ]
+ },
+ {
   "matchId": "m-e5deb84942",
   "leagueId": "kbl",
   "date": "2026-12-24",

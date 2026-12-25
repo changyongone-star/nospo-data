@@ -4522,7 +4522,7 @@
  },
  {
   "id": "IFmEDMx3QWI",
-  "published": "2026-12-24T06:05:47Z",
+  "published": "2026-12-24T06:05:47+00:00",
   "leagueId": "nba",
   "a": "nba-por",
   "b": "nba-bos",
@@ -4536,7 +4536,7 @@
  },
  {
   "id": "5nzFeW3CKwE",
-  "published": "2026-12-24T06:28:12Z",
+  "published": "2026-12-24T06:28:12+00:00",
   "leagueId": "nba",
   "a": "nba-gsw",
   "b": "nba-lac",

@@ -4829,5 +4829,18 @@
   "event": "UCL",
   "quality": 1,
   "emb": true
+ },
+ {
+  "id": "84tEaiKBWRk",
+  "published": "2026-12-25T09:20:52+00:00",
+  "leagueId": "wkbl",
+  "a": "wkbl-samsung",
+  "b": "wkbl-shinhan",
+  "unit": "single",
+  "n": null,
+  "stage": "",
+  "event": "여자프로농구",
+  "dateStr": "12/25",
+  "emb": true
  }
 ]

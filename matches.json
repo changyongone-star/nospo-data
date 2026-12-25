@@ -32,6 +32,22 @@
   ]
  },
  {
+  "matchId": "m-9307f74aa7",
+  "leagueId": "wkbl",
+  "date": "2026-12-23",
+  "league": "WKBL",
+  "teamA": "wkbl-bnk",
+  "teamB": "wkbl-kb",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "wDBA_yOQdFE"
+   }
+  ]
+ },
+ {
   "matchId": "m-1597c78ca4",
   "leagueId": "epl",
   "date": "2026-12-22",
@@ -108,6 +124,22 @@
    {
     "setNo": 1,
     "videoId": "Z_WCab2D1ww"
+   }
+  ]
+ },
+ {
+  "matchId": "m-b925212fab",
+  "leagueId": "wkbl",
+  "date": "2026-12-21",
+  "league": "WKBL",
+  "teamA": "wkbl-hana",
+  "teamB": "wkbl-shinhan",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "9_oxPp3BWUI"
    }
   ]
  },
@@ -208,6 +240,54 @@
   ]
  },
  {
+  "matchId": "m-138e26ca51",
+  "leagueId": "wkbl",
+  "date": "2026-12-20",
+  "league": "WKBL",
+  "teamA": "wkbl-samsung",
+  "teamB": "wkbl-woori",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "6UbiOg5bCWQ"
+   }
+  ]
+ },
+ {
+  "matchId": "m-372528f738",
+  "leagueId": "seriea",
+  "date": "2026-12-20",
+  "league": "세리에A 16R",
+  "teamA": "seriea:AC 밀란",
+  "teamB": "seriea:코모",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "y4OZoCILJLw"
+   }
+  ]
+ },
+ {
+  "matchId": "m-3574350367",
+  "leagueId": "seriea",
+  "date": "2026-12-20",
+  "league": "세리에A 16R",
+  "teamA": "seriea:AS 로마",
+  "teamB": "seriea:유벤투스",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "x_R6_wyIOGU"
+   }
+  ]
+ },
+ {
   "matchId": "m-44d3670843",
   "leagueId": "kbl",
   "date": "2026-12-19",
@@ -256,6 +336,38 @@
   ]
  },
  {
+  "matchId": "m-eadc5c1a0d",
+  "leagueId": "wkbl",
+  "date": "2026-12-19",
+  "league": "WKBL",
+  "teamA": "wkbl-kb",
+  "teamB": "wkbl-shinhan",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "RNgdwx2t6-s"
+   }
+  ]
+ },
+ {
+  "matchId": "m-0e72660794",
+  "leagueId": "wkbl",
+  "date": "2026-12-19",
+  "league": "WKBL",
+  "teamA": "wkbl-bnk",
+  "teamB": "wkbl-woori",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "VMQbh1kPnEY"
+   }
+  ]
+ },
+ {
   "matchId": "m-71d3a19bf8",
   "leagueId": "kbl",
   "date": "2026-12-18",
@@ -268,6 +380,22 @@
    {
     "setNo": 1,
     "videoId": "r-RCw8n1T_c"
+   }
+  ]
+ },
+ {
+  "matchId": "m-0c90c99832",
+  "leagueId": "wkbl",
+  "date": "2026-12-18",
+  "league": "WKBL",
+  "teamA": "wkbl-hana",
+  "teamB": "wkbl-samsung",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "DvwGPHjTgmk"
    }
   ]
  },
@@ -300,6 +428,22 @@
    {
     "setNo": 1,
     "videoId": "0AB7Twhe6l4"
+   }
+  ]
+ },
+ {
+  "matchId": "m-8be868bf0b",
+  "leagueId": "wkbl",
+  "date": "2026-12-16",
+  "league": "WKBL",
+  "teamA": "wkbl-shinhan",
+  "teamB": "wkbl-woori",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "txcGfXjrV6U"
    }
   ]
  },
@@ -416,6 +560,54 @@
   ]
  },
  {
+  "matchId": "m-7274640d7d",
+  "leagueId": "wkbl",
+  "date": "2026-12-14",
+  "league": "WKBL",
+  "teamA": "wkbl-bnk",
+  "teamB": "wkbl-samsung",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "13kr6ODJrAM"
+   }
+  ]
+ },
+ {
+  "matchId": "m-eeae01120b",
+  "leagueId": "seriea",
+  "date": "2026-12-14",
+  "league": "세리에A 15R",
+  "teamA": "seriea:인터 밀란",
+  "teamB": "seriea:토리노",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "VqcaR2HJXYE"
+   }
+  ]
+ },
+ {
+  "matchId": "m-efe6364863",
+  "leagueId": "seriea",
+  "date": "2026-12-14",
+  "league": "세리에A 15R",
+  "teamA": "seriea:AS 로마",
+  "teamB": "seriea:라치오",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "5Fo3fBdsLXI"
+   }
+  ]
+ },
+ {
   "matchId": "m-bc01e866a9",
   "leagueId": "epl",
   "date": "2026-12-13",
@@ -512,6 +704,22 @@
   ]
  },
  {
+  "matchId": "m-1ee98d8c70",
+  "leagueId": "wkbl",
+  "date": "2026-12-13",
+  "league": "WKBL",
+  "teamA": "wkbl-hana",
+  "teamB": "wkbl-kb",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "K_YLTrpoz6w"
+   }
+  ]
+ },
+ {
   "matchId": "m-1a4700ca2b",
   "leagueId": "kbl",
   "date": "2026-12-12",
@@ -560,6 +768,38 @@
   ]
  },
  {
+  "matchId": "m-7d32024af4",
+  "leagueId": "wkbl",
+  "date": "2026-12-12",
+  "league": "WKBL",
+  "teamA": "wkbl-bnk",
+  "teamB": "wkbl-shinhan",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "y7fLewWaJZw"
+   }
+  ]
+ },
+ {
+  "matchId": "m-8f8951edb4",
+  "leagueId": "wkbl",
+  "date": "2026-12-12",
+  "league": "WKBL",
+  "teamA": "wkbl-hana",
+  "teamB": "wkbl-woori",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "6h1qaTvPTtE"
+   }
+  ]
+ },
+ {
   "matchId": "m-47e5eb2bfc",
   "leagueId": "kbl",
   "date": "2026-12-11",
@@ -576,6 +816,38 @@
   ]
  },
  {
+  "matchId": "m-f6618350fd",
+  "leagueId": "wkbl",
+  "date": "2026-12-11",
+  "league": "WKBL",
+  "teamA": "wkbl-kb",
+  "teamB": "wkbl-samsung",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "9I7Pg_n046Q"
+   }
+  ]
+ },
+ {
+  "matchId": "m-631c5e5236",
+  "leagueId": "ucl",
+  "date": "2026-12-11",
+  "league": "챔피언스리그 리그 페이즈",
+  "teamA": "ucl:랑스",
+  "teamB": "ucl:보되/글림트",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "-1Ls-TXm1p4"
+   }
+  ]
+ },
+ {
   "matchId": "m-b1c6540508",
   "leagueId": "kbl",
   "date": "2026-12-10",
@@ -588,6 +860,134 @@
    {
     "setNo": 1,
     "videoId": "PtFs9K_1M-8"
+   }
+  ]
+ },
+ {
+  "matchId": "m-7ed5ccce58",
+  "leagueId": "ucl",
+  "date": "2026-12-10",
+  "league": "챔피언스리그 리그 페이즈",
+  "teamA": "ucl:LASK",
+  "teamB": "ucl:페네르바체",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "UneU1wkEVCg"
+   }
+  ]
+ },
+ {
+  "matchId": "m-badc98cd9a",
+  "leagueId": "ucl",
+  "date": "2026-12-10",
+  "league": "챔피언스리그 리그 페이즈",
+  "teamA": "ucl:릴",
+  "teamB": "ucl:슈투트가르트",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "yNZk0rMiEUs"
+   }
+  ]
+ },
+ {
+  "matchId": "m-a50e7935e5",
+  "leagueId": "ucl",
+  "date": "2026-12-10",
+  "league": "챔피언스리그 리그 페이즈",
+  "teamA": "ucl:리버풀",
+  "teamB": "ucl:포르투",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "fNI1RACVdVc"
+   }
+  ]
+ },
+ {
+  "matchId": "m-3518025f17",
+  "leagueId": "ucl",
+  "date": "2026-12-10",
+  "league": "챔피언스리그 리그 페이즈",
+  "teamA": "ucl:레알 마드리드",
+  "teamB": "ucl:아스날",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "6zOE-1lpP_8"
+   }
+  ]
+ },
+ {
+  "matchId": "m-6caecb23cf",
+  "leagueId": "ucl",
+  "date": "2026-12-10",
+  "league": "챔피언스리그 리그 페이즈",
+  "teamA": "ucl:도르트문트",
+  "teamB": "ucl:인터 밀란",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "CWbY_L5qTmg"
+   }
+  ]
+ },
+ {
+  "matchId": "m-08de3ae4e8",
+  "leagueId": "ucl",
+  "date": "2026-12-10",
+  "league": "챔피언스리그 리그 페이즈",
+  "teamA": "ucl:AT 마드리드",
+  "teamB": "ucl:PSV",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "pyZUnqImZQ8"
+   }
+  ]
+ },
+ {
+  "matchId": "m-eed258bcc7",
+  "leagueId": "ucl",
+  "date": "2026-12-10",
+  "league": "챔피언스리그 리그 페이즈",
+  "teamA": "ucl:레알 베티스",
+  "teamB": "ucl:코모",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "ZOhdPQ-PsKw"
+   }
+  ]
+ },
+ {
+  "matchId": "m-71bc16b85c",
+  "leagueId": "ucl",
+  "date": "2026-12-10",
+  "league": "챔피언스리그 리그 페이즈",
+  "teamA": "ucl:브라티슬라바",
+  "teamB": "ucl:샤흐타르",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "U_wjXscPROA"
    }
   ]
  },

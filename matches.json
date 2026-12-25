@@ -16,6 +16,38 @@
   ]
  },
  {
+  "matchId": "m-468defd324",
+  "leagueId": "kbl",
+  "date": "2026-12-25",
+  "league": "KBL",
+  "teamA": "kbl-kogas",
+  "teamB": "kbl-lg",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "mtb8VsoKIEU"
+   }
+  ]
+ },
+ {
+  "matchId": "m-1c8d1525ec",
+  "leagueId": "kbl",
+  "date": "2026-12-25",
+  "league": "KBL",
+  "teamA": "kbl-mobis",
+  "teamB": "kbl-sono",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "7h0xmqpkXiE"
+   }
+  ]
+ },
+ {
   "matchId": "m-e5deb84942",
   "leagueId": "kbl",
   "date": "2026-12-24",

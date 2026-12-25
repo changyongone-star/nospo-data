@@ -4842,5 +4842,31 @@
   "event": "여자프로농구",
   "dateStr": "12/25",
   "emb": true
+ },
+ {
+  "id": "mtb8VsoKIEU",
+  "published": "2026-12-25T13:00:36+00:00",
+  "leagueId": "kbl",
+  "a": "kbl-lg",
+  "b": "kbl-kogas",
+  "unit": "single",
+  "n": null,
+  "stage": "",
+  "event": "2026-27 KCC 프로농구",
+  "dateStr": "12/25",
+  "emb": true
+ },
+ {
+  "id": "7h0xmqpkXiE",
+  "published": "2026-12-25T13:00:30+00:00",
+  "leagueId": "kbl",
+  "a": "kbl-sono",
+  "b": "kbl-mobis",
+  "unit": "single",
+  "n": null,
+  "stage": "",
+  "event": "2026-27 KCC 프로농구",
+  "dateStr": "12/25",
+  "emb": true
  }
 ]

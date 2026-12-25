@@ -11,6 +11,7 @@ const SOURCES = [
   { name: 'TVING SPORTS', channel: 'UC8JtQf77wqhVpOQ8Cze8JjA', parse: parseTving },
   { name: '쿠팡플레이 스포츠', channel: 'UCnBht7BrOx-A328KFXgysqQ', parse: parseCoupang },
   { name: 'NBA', channel: 'UCWJ2lWNubArHWmf3FIHbfcQ', parse: parseNba },
+  { name: 'SPOTV', channel: 'UCtm_QoN2SIxwCE-59shX7Qg', parse: parseSpotv },
 ];
 const KEEP_VIDEO_DAYS = 30; // 유튜브 데이터 보관 30일 원칙
 const KEEP_MATCH_DAYS = 120;
@@ -85,6 +86,33 @@ export function parseCoupang(title) {
     stage: m[2],
     event: m[1],
     quality: m[5] === '풀' ? 2 : 1, // 풀 하이라이트를 우선
+  };
+}
+
+// SPOTV: 챔피언스리그·세리에A(SPOTV FOOTBALL), 여자프로농구
+// [26/27 세리에A] 16R AC 밀란 vs 코모 3분 하이라이트｜SPOTV FOOTBALL
+// [26/27 UCL] 아스날 vs 릴 3분 하이라이트｜SPOTV FOOTBALL
+// [여자프로농구] KB스타즈 vs BNK 썸ㅣ5분 하이라이트 (12.23)
+const WKBL = { KB스타즈: 'kb', 우리은행: 'woori', 삼성생명: 'samsung', 신한은행: 'shinhan', 하나은행: 'hana', BNK썸: 'bnk' };
+export function parseSpotv(title) {
+  let m = title.match(/^\[여자프로농구\]\s*(.+?) vs (.+?)\s*[ㅣ|｜]\s*(\d+)분 하이라이트\s*\((\d{1,2})\.(\d{1,2})\)$/);
+  if (m) {
+    const id = (x) => mapTeam('wkbl', WKBL, x.replace(/\s+/g, ''));
+    return { leagueId: 'wkbl', a: id(m[1]), b: id(m[2]), unit: 'single', n: null, stage: '', event: '여자프로농구', dateStr: `${m[4]}/${m[5]}` };
+  }
+  m = title.match(/^\[\d{2}\/\d{2} (세리에A|UCL)\]\s+(?:(\d+R)\s+)?(.+?) vs (.+?)\s+(풀|\d+분)?\s*하이라이트\s*[｜|ㅣ]\s*SPOTV FOOTBALL$/);
+  if (!m) return null;
+  const leagueId = m[1] === 'UCL' ? 'ucl' : 'seriea';
+  if (leagueId === 'seriea' && !m[2]) return null; // 라운드 없는 세리에A 영상(코파 등)은 제외
+  return {
+    leagueId,
+    a: `${leagueId}:${m[3].trim()}`,
+    b: `${leagueId}:${m[4].trim()}`,
+    unit: 'single',
+    n: null,
+    stage: m[2] ?? '',
+    event: m[1],
+    quality: m[5] === '풀' ? 2 : 1,
   };
 }
 
@@ -216,6 +244,10 @@ const leagueLabel = (v) => {
   if (v.leagueId === 'epl') return `프리미어리그 ${v.stage}`;
   if (v.leagueId === 'kleague') return `K리그1 ${v.stage}`;
   if (v.leagueId === 'laliga') return `라리가 ${v.stage}`;
+  if (v.leagueId === 'seriea') return `세리에A ${v.stage}`;
+  if (v.leagueId === 'wkbl') return 'WKBL';
+  // 챔피언스리그: 2~6월 경기는 녹아웃 단계 — 대진만 보여도 앞 단계 결과가 드러나서 사이트가 대진을 가린다 ('녹아웃' 글자로 판단)
+  if (v.leagueId === 'ucl') return [2, 3, 4, 5, 6].includes(Number(kstDate(v.published).slice(5, 7))) ? '챔피언스리그 녹아웃' : '챔피언스리그 리그 페이즈';
   return v.event;
 };
 const SERIES_LEN = (v) => (v.leagueId === 'kbo' ? (/한국시리즈/.test(v.stage) ? 7 : /와일드카드/.test(v.stage) ? 3 : 5) : 5);

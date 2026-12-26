@@ -1,6 +1,6 @@
 {
- "checkedAt": "2026-12-26T09:00:45.460Z",
- "matches": 222,
+ "checkedAt": "2026-12-26T10:22:15.089Z",
+ "matches": 223,
  "latestByLeague": {
   "wkbl": "2026-12-26",
   "kbl": "2026-12-25",
@@ -35,7 +35,7 @@
    "apiAdded": 0
   },
   "SPOTV": {
-   "parsed": 10,
+   "parsed": 11,
    "apiParsed": 26,
    "apiAdded": 0
   }

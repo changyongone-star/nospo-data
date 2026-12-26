@@ -4919,5 +4919,18 @@
   "event": "2026-27 KCC 프로농구",
   "dateStr": "12/26",
   "emb": true
+ },
+ {
+  "id": "94M0q3MORxI",
+  "published": "2026-12-26T18:30:01+00:00",
+  "leagueId": "epl",
+  "a": "epl:아스톤 빌라",
+  "b": "epl:리즈",
+  "unit": "single",
+  "n": null,
+  "stage": "17R",
+  "event": "프리미어리그",
+  "quality": 1,
+  "emb": true
  }
 ]

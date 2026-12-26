@@ -1,19 +1,5 @@
 [
  {
-  "id": "LxVYg_oWtq8",
-  "published": "2026-11-26T02:34:50Z",
-  "leagueId": "nba",
-  "a": "nba-mia",
-  "b": "nba-phi",
-  "unit": "single",
-  "n": null,
-  "stage": "NBA컵",
-  "event": "NBA",
-  "dateStr": "2026/11/25",
-  "quality": 2,
-  "emb": false
- },
- {
   "id": "7W5dg0c7C3A",
   "published": "2026-11-26T02:47:18Z",
   "leagueId": "nba",

@@ -4959,5 +4959,18 @@
   "dateStr": "2026/12/26",
   "quality": 1,
   "emb": false
+ },
+ {
+  "id": "g_E1cecHtPc",
+  "published": "2026-12-26T22:00:07+00:00",
+  "leagueId": "epl",
+  "a": "epl:헐 시티",
+  "b": "epl:리버풀",
+  "unit": "single",
+  "n": null,
+  "stage": "17R",
+  "event": "프리미어리그",
+  "quality": 1,
+  "emb": true
  }
 ]

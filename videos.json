@@ -4932,5 +4932,18 @@
   "event": "프리미어리그",
   "quality": 1,
   "emb": true
+ },
+ {
+  "id": "ras7tP2vMSk",
+  "published": "2026-12-26T21:00:10+00:00",
+  "leagueId": "epl",
+  "a": "epl:토트넘",
+  "b": "epl:본머스",
+  "unit": "single",
+  "n": null,
+  "stage": "17R",
+  "event": "프리미어리그",
+  "quality": 1,
+  "emb": true
  }
 ]

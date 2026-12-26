@@ -4395,7 +4395,7 @@
  },
  {
   "id": "wDBA_yOQdFE",
-  "published": "2026-12-23T12:11:07+00:00",
+  "published": "2026-12-23T12:11:07Z",
   "leagueId": "wkbl",
   "a": "wkbl-kb",
   "b": "wkbl-bnk",
@@ -4408,7 +4408,7 @@
  },
  {
   "id": "9_oxPp3BWUI",
-  "published": "2026-12-21T12:12:55+00:00",
+  "published": "2026-12-21T12:12:55Z",
   "leagueId": "wkbl",
   "a": "wkbl-hana",
   "b": "wkbl-shinhan",
@@ -4421,7 +4421,7 @@
  },
  {
   "id": "6UbiOg5bCWQ",
-  "published": "2026-12-20T09:28:30+00:00",
+  "published": "2026-12-20T09:28:30Z",
   "leagueId": "wkbl",
   "a": "wkbl-woori",
   "b": "wkbl-samsung",
@@ -4434,7 +4434,7 @@
  },
  {
   "id": "y4OZoCILJLw",
-  "published": "2026-12-20T05:00:11+00:00",
+  "published": "2026-12-20T05:00:11Z",
   "leagueId": "seriea",
   "a": "seriea:AC 밀란",
   "b": "seriea:코모",
@@ -4447,7 +4447,7 @@
  },
  {
   "id": "x_R6_wyIOGU",
-  "published": "2026-12-20T05:00:07+00:00",
+  "published": "2026-12-20T05:00:07Z",
   "leagueId": "seriea",
   "a": "seriea:AS 로마",
   "b": "seriea:유벤투스",
@@ -4460,7 +4460,7 @@
  },
  {
   "id": "RNgdwx2t6-s",
-  "published": "2026-12-19T09:29:38+00:00",
+  "published": "2026-12-19T09:29:38Z",
   "leagueId": "wkbl",
   "a": "wkbl-shinhan",
   "b": "wkbl-kb",
@@ -4473,7 +4473,7 @@
  },
  {
   "id": "VMQbh1kPnEY",
-  "published": "2026-12-19T07:21:27+00:00",
+  "published": "2026-12-19T07:21:27Z",
   "leagueId": "wkbl",
   "a": "wkbl-woori",
   "b": "wkbl-bnk",
@@ -4486,7 +4486,7 @@
  },
  {
   "id": "DvwGPHjTgmk",
-  "published": "2026-12-18T12:30:49+00:00",
+  "published": "2026-12-18T12:30:49Z",
   "leagueId": "wkbl",
   "a": "wkbl-samsung",
   "b": "wkbl-hana",
@@ -4720,7 +4720,7 @@
  },
  {
   "id": "84tEaiKBWRk",
-  "published": "2026-12-25T09:20:52+00:00",
+  "published": "2026-12-25T09:20:52Z",
   "leagueId": "wkbl",
   "a": "wkbl-samsung",
   "b": "wkbl-shinhan",

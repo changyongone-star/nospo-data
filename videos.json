@@ -4880,5 +4880,18 @@
   "event": "여자프로농구",
   "dateStr": "12/26",
   "emb": true
+ },
+ {
+  "id": "IanE0PG4Res",
+  "published": "2026-12-26T09:11:54+00:00",
+  "leagueId": "wkbl",
+  "a": "wkbl-bnk",
+  "b": "wkbl-woori",
+  "unit": "single",
+  "n": null,
+  "stage": "",
+  "event": "여자프로농구",
+  "dateStr": "12/26",
+  "emb": true
  }
 ]

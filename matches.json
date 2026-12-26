@@ -16,6 +16,22 @@
   ]
  },
  {
+  "matchId": "m-b3b1b4f164",
+  "leagueId": "wkbl",
+  "date": "2026-12-26",
+  "league": "WKBL",
+  "teamA": "wkbl-bnk",
+  "teamB": "wkbl-woori",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "IanE0PG4Res"
+   }
+  ]
+ },
+ {
   "matchId": "m-85d9ebfe13",
   "leagueId": "wkbl",
   "date": "2026-12-25",

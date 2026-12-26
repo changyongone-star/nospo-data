@@ -4972,5 +4972,18 @@
   "event": "프리미어리그",
   "quality": 1,
   "emb": true
+ },
+ {
+  "id": "NT4iEj-jR2Y",
+  "published": "2026-12-26T23:00:41+00:00",
+  "leagueId": "epl",
+  "a": "epl:뉴캐슬",
+  "b": "epl:맨시티",
+  "unit": "single",
+  "n": null,
+  "stage": "17R",
+  "event": "프리미어리그",
+  "quality": 1,
+  "emb": true
  }
 ]

@@ -1,18 +1,5 @@
 [
  {
-  "id": "3RPzfSWIHE0",
-  "published": "2026-11-27T23:39:00Z",
-  "leagueId": "epl",
-  "a": "epl:노팅엄",
-  "b": "epl:첼시",
-  "unit": "single",
-  "n": null,
-  "stage": "12R",
-  "event": "프리미어리그",
-  "quality": 1,
-  "emb": true
- },
- {
   "id": "kon85l31x1M",
   "published": "2026-11-28T03:04:58Z",
   "leagueId": "nba",

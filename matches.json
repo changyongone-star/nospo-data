@@ -80,6 +80,38 @@
   ]
  },
  {
+  "matchId": "m-c2e47f5b15",
+  "leagueId": "kbl",
+  "date": "2026-12-27",
+  "league": "KBL",
+  "teamA": "kbl-mobis",
+  "teamB": "kbl-sk",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "6Y4obCW8AVo"
+   }
+  ]
+ },
+ {
+  "matchId": "m-50c6ee372b",
+  "leagueId": "kbl",
+  "date": "2026-12-27",
+  "league": "KBL",
+  "teamA": "kbl-kogas",
+  "teamB": "kbl-samsung",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "ir4froBzbsM"
+   }
+  ]
+ },
+ {
   "matchId": "m-2ecd34402b",
   "leagueId": "wkbl",
   "date": "2026-12-26",

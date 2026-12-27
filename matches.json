@@ -32,6 +32,22 @@
   ]
  },
  {
+  "matchId": "m-95473635c5",
+  "leagueId": "epl",
+  "date": "2026-12-28",
+  "league": "프리미어리그 17R",
+  "teamA": "epl:아스날",
+  "teamB": "epl:크리스탈 팰리스",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "25SG7WtrjIA"
+   }
+  ]
+ },
+ {
   "matchId": "m-5792964f03",
   "leagueId": "epl",
   "date": "2026-12-27",

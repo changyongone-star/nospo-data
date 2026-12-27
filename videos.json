@@ -5097,5 +5097,18 @@
   "dateStr": "2026/12/26",
   "quality": 1,
   "emb": false
+ },
+ {
+  "id": "J9Zj-_3YHW4",
+  "published": "2026-12-27T09:14:24+00:00",
+  "leagueId": "wkbl",
+  "a": "wkbl-kb",
+  "b": "wkbl-shinhan",
+  "unit": "single",
+  "n": null,
+  "stage": "",
+  "event": "여자프로농구",
+  "dateStr": "12/27",
+  "emb": true
  }
 ]

@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-27T01:19:57.861Z",
+ "checkedAt": "2026-12-27T02:41:42.630Z",
  "matches": 229,
  "latestByLeague": {
   "epl": "2026-12-27",
@@ -31,7 +31,7 @@
   },
   "NBA": {
    "parsed": 8,
-   "apiParsed": 20,
+   "apiParsed": 19,
    "apiAdded": 0
   },
   "SPOTV": {

@@ -5162,5 +5162,18 @@
   "event": "프리미어리그",
   "quality": 1,
   "emb": true
+ },
+ {
+  "id": "A2MlDhtyMhQ",
+  "published": "2026-12-27T22:00:07+00:00",
+  "leagueId": "epl",
+  "a": "epl:맨유",
+  "b": "epl:노팅엄",
+  "unit": "single",
+  "n": null,
+  "stage": "17R",
+  "event": "프리미어리그",
+  "quality": 1,
+  "emb": true
  }
 ]

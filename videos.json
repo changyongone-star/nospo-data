@@ -5097,5 +5097,18 @@
   "dateStr": "2026/12/27",
   "quality": 2,
   "emb": false
+ },
+ {
+  "id": "BlBjNKN0hpk",
+  "published": "2026-12-28T12:21:10+00:00",
+  "leagueId": "wkbl",
+  "a": "wkbl-hana",
+  "b": "wkbl-samsung",
+  "unit": "single",
+  "n": null,
+  "stage": "",
+  "event": "여자프로농구",
+  "dateStr": "12/28",
+  "emb": true
  }
 ]

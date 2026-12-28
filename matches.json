@@ -48,6 +48,22 @@
   ]
  },
  {
+  "matchId": "m-e9a0935f67",
+  "leagueId": "wkbl",
+  "date": "2026-12-28",
+  "league": "WKBL",
+  "teamA": "wkbl-hana",
+  "teamB": "wkbl-samsung",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "BlBjNKN0hpk"
+   }
+  ]
+ },
+ {
   "matchId": "m-5792964f03",
   "leagueId": "epl",
   "date": "2026-12-27",

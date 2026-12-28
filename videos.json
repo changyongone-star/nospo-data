@@ -1,19 +1,5 @@
 [
  {
-  "id": "kon85l31x1M",
-  "published": "2026-11-28T03:04:58Z",
-  "leagueId": "nba",
-  "a": "nba-mia",
-  "b": "nba-nyk",
-  "unit": "single",
-  "n": null,
-  "stage": "NBA컵",
-  "event": "NBA",
-  "dateStr": "2026/11/27",
-  "quality": 1,
-  "emb": false
- },
- {
   "id": "ps8mYgSrs6A",
   "published": "2026-11-28T03:18:48Z",
   "leagueId": "nba",
@@ -5031,7 +5017,7 @@
  },
  {
   "id": "PAxT9EJV5UQ",
-  "published": "2026-12-27T03:59:11+00:00",
+  "published": "2026-12-27T03:59:11Z",
   "leagueId": "nba",
   "a": "nba-det",
   "b": "nba-chi",
@@ -5059,7 +5045,7 @@
  },
  {
   "id": "6mh5-DZuIFE",
-  "published": "2026-12-27T05:21:39+00:00",
+  "published": "2026-12-27T05:21:39Z",
   "leagueId": "nba",
   "a": "nba-phx",
   "b": "nba-dal",
@@ -5073,7 +5059,7 @@
  },
  {
   "id": "IwC7gVRl1Zg",
-  "published": "2026-12-27T06:11:43+00:00",
+  "published": "2026-12-27T06:11:43Z",
   "leagueId": "nba",
   "a": "nba-mem",
   "b": "nba-lac",
@@ -5178,7 +5164,7 @@
  },
  {
   "id": "HZxiPq0oLX0",
-  "published": "2026-12-27T23:14:39+00:00",
+  "published": "2026-12-27T23:14:39Z",
   "leagueId": "nba",
   "a": "nba-okc",
   "b": "nba-hou",
@@ -5192,7 +5178,7 @@
  },
  {
   "id": "NVrpLc-ofVU",
-  "published": "2026-12-28T01:42:39+00:00",
+  "published": "2026-12-28T01:42:39Z",
   "leagueId": "nba",
   "a": "nba-mil",
   "b": "nba-orl",
@@ -5206,7 +5192,7 @@
  },
  {
   "id": "rgHIX5XOlx8",
-  "published": "2026-12-28T01:40:11+00:00",
+  "published": "2026-12-28T01:40:11Z",
   "leagueId": "nba",
   "a": "nba-uta",
   "b": "nba-sac",
@@ -5220,7 +5206,7 @@
  },
  {
   "id": "Vb-1gsZCPd8",
-  "published": "2026-12-28T01:50:48+00:00",
+  "published": "2026-12-28T01:50:48Z",
   "leagueId": "nba",
   "a": "nba-bkn",
   "b": "nba-nyk",
@@ -5234,7 +5220,7 @@
  },
  {
   "id": "6zIS7QzvWIk",
-  "published": "2026-12-28T01:48:12+00:00",
+  "published": "2026-12-28T01:48:12Z",
   "leagueId": "nba",
   "a": "nba-was",
   "b": "nba-cle",
@@ -5248,7 +5234,7 @@
  },
  {
   "id": "EATx4YY06K4",
-  "published": "2026-12-28T02:00:04+00:00",
+  "published": "2026-12-28T02:00:04Z",
   "leagueId": "nba",
   "a": "nba-cha",
   "b": "nba-mia",

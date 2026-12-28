@@ -5245,5 +5245,19 @@
   "dateStr": "2026/12/27",
   "quality": 1,
   "emb": false
+ },
+ {
+  "id": "EATx4YY06K4",
+  "published": "2026-12-28T02:00:04+00:00",
+  "leagueId": "nba",
+  "a": "nba-cha",
+  "b": "nba-mia",
+  "unit": "single",
+  "n": null,
+  "stage": "",
+  "event": "NBA",
+  "dateStr": "2026/12/27",
+  "quality": 1,
+  "emb": false
  }
 ]

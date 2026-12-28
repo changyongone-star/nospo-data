@@ -1,33 +1,5 @@
 [
  {
-  "id": "xstiIpuJ4Ks",
-  "published": "2026-11-28T05:32:23Z",
-  "leagueId": "nba",
-  "a": "nba-gsw",
-  "b": "nba-por",
-  "unit": "single",
-  "n": null,
-  "stage": "NBA컵",
-  "event": "NBA",
-  "dateStr": "2026/11/27",
-  "quality": 1,
-  "emb": false
- },
- {
-  "id": "L_lhywuFSXs",
-  "published": "2026-11-28T05:37:34Z",
-  "leagueId": "nba",
-  "a": "nba-lal",
-  "b": "nba-sas",
-  "unit": "single",
-  "n": null,
-  "stage": "NBA컵",
-  "event": "NBA",
-  "dateStr": "2026/11/27",
-  "quality": 1,
-  "emb": false
- },
- {
   "id": "Evj14o6Hslw",
   "published": "2026-11-28T06:20:20Z",
   "leagueId": "nba",
@@ -4999,7 +4971,7 @@
  },
  {
   "id": "NkAYVuhRpFw",
-  "published": "2026-12-27T20:00:11+00:00",
+  "published": "2026-12-27T20:00:11Z",
   "leagueId": "epl",
   "a": "epl:코번트리",
   "b": "epl:첼시",
@@ -5012,7 +4984,7 @@
  },
  {
   "id": "A2MlDhtyMhQ",
-  "published": "2026-12-27T22:00:07+00:00",
+  "published": "2026-12-27T22:00:07Z",
   "leagueId": "epl",
   "a": "epl:맨유",
   "b": "epl:노팅엄",
@@ -5025,7 +4997,7 @@
  },
  {
   "id": "25SG7WtrjIA",
-  "published": "2026-12-27T22:46:53+00:00",
+  "published": "2026-12-27T22:46:53Z",
   "leagueId": "epl",
   "a": "epl:크리스탈 팰리스",
   "b": "epl:아스날",

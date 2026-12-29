@@ -4923,7 +4923,7 @@
  },
  {
   "id": "0mYloJXTpYE",
-  "published": "2026-12-28T03:49:52+00:00",
+  "published": "2026-12-28T03:49:52Z",
   "leagueId": "nba",
   "a": "nba-por",
   "b": "nba-det",
@@ -4937,7 +4937,7 @@
  },
  {
   "id": "3DsdyNGYTAw",
-  "published": "2026-12-28T03:49:56+00:00",
+  "published": "2026-12-28T03:49:56Z",
   "leagueId": "nba",
   "a": "nba-atl",
   "b": "nba-sas",
@@ -4951,7 +4951,7 @@
  },
  {
   "id": "ho7P1UOvl8E",
-  "published": "2026-12-28T04:15:13+00:00",
+  "published": "2026-12-28T04:15:13Z",
   "leagueId": "nba",
   "a": "nba-min",
   "b": "nba-gsw",
@@ -4965,7 +4965,7 @@
  },
  {
   "id": "9BGDAuHr2FI",
-  "published": "2026-12-28T04:46:08+00:00",
+  "published": "2026-12-28T04:46:08Z",
   "leagueId": "nba",
   "a": "nba-phi",
   "b": "nba-lac",
@@ -4979,7 +4979,7 @@
  },
  {
   "id": "bQ8o8fLQUL4",
-  "published": "2026-12-28T04:44:29+00:00",
+  "published": "2026-12-28T04:44:29Z",
   "leagueId": "nba",
   "a": "nba-mem",
   "b": "nba-lal",
@@ -4993,7 +4993,7 @@
  },
  {
   "id": "YS3ue4Of69c",
-  "published": "2026-12-28T05:39:32+00:00",
+  "published": "2026-12-28T05:39:32Z",
   "leagueId": "nba",
   "a": "nba-min",
   "b": "nba-gsw",
@@ -5030,5 +5030,19 @@
   "event": "2026-27 KCC 프로농구",
   "dateStr": "12/28",
   "emb": true
+ },
+ {
+  "id": "FBU8gL_wagc",
+  "published": "2026-12-29T03:17:54Z",
+  "leagueId": "nba",
+  "a": "nba-nop",
+  "b": "nba-tor",
+  "unit": "single",
+  "n": null,
+  "stage": "",
+  "event": "NBA",
+  "dateStr": "2026/12/28",
+  "quality": 1,
+  "emb": false
  }
 ]

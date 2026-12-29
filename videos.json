@@ -1,31 +1,5 @@
 [
  {
-  "id": "Yw02Ijl3VIQ",
-  "published": "2026-11-29T11:01:11Z",
-  "leagueId": "kleague",
-  "a": "kleague:인천",
-  "b": "kleague:강원",
-  "unit": "single",
-  "n": null,
-  "stage": "37R",
-  "event": "K리그1",
-  "quality": 1,
-  "emb": true
- },
- {
-  "id": "fTq0mP3OvrA",
-  "published": "2026-11-29T11:00:03Z",
-  "leagueId": "kleague",
-  "a": "kleague:울산",
-  "b": "kleague:전북",
-  "unit": "single",
-  "n": null,
-  "stage": "37R",
-  "event": "K리그1",
-  "quality": 2,
-  "emb": true
- },
- {
   "id": "B2cNmXoeV4o",
   "published": "2026-11-29T13:30:03Z",
   "leagueId": "kleague",

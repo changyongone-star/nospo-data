@@ -28,20 +28,6 @@
   "emb": false
  },
  {
-  "id": "7zlyFX_dCow",
-  "published": "2026-11-29T23:37:26Z",
-  "leagueId": "nba",
-  "a": "nba-mia",
-  "b": "nba-cle",
-  "unit": "single",
-  "n": null,
-  "stage": "",
-  "event": "NBA",
-  "dateStr": "2026/11/29",
-  "quality": 1,
-  "emb": false
- },
- {
   "id": "kmcktbfXiCc",
   "published": "2026-11-30T00:34:07Z",
   "leagueId": "nba",
@@ -4960,6 +4946,19 @@
   "leagueId": "epl",
   "a": "epl:토트넘",
   "b": "epl:브라이튼",
+  "unit": "single",
+  "n": null,
+  "stage": "18R",
+  "event": "프리미어리그",
+  "quality": 1,
+  "emb": true
+ },
+ {
+  "id": "qujGBNXUV9s",
+  "published": "2026-12-29T23:34:28+00:00",
+  "leagueId": "epl",
+  "a": "epl:에버턴",
+  "b": "epl:맨시티",
   "unit": "single",
   "n": null,
   "stage": "18R",

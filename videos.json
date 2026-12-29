@@ -1,18 +1,5 @@
 [
  {
-  "id": "B2cNmXoeV4o",
-  "published": "2026-11-29T13:30:03Z",
-  "leagueId": "kleague",
-  "a": "kleague:인천",
-  "b": "kleague:강원",
-  "unit": "single",
-  "n": null,
-  "stage": "37R",
-  "event": "K리그1",
-  "quality": 2,
-  "emb": true
- },
- {
   "id": "7VRK8N75Ax4",
   "published": "2026-11-29T18:00:06Z",
   "leagueId": "epl",

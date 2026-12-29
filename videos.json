@@ -3931,7 +3931,7 @@
  },
  {
   "id": "wDBA_yOQdFE",
-  "published": "2026-12-23T12:11:07+00:00",
+  "published": "2026-12-23T12:11:07Z",
   "leagueId": "wkbl",
   "a": "wkbl-kb",
   "b": "wkbl-bnk",
@@ -3944,7 +3944,7 @@
  },
  {
   "id": "9_oxPp3BWUI",
-  "published": "2026-12-21T12:12:55+00:00",
+  "published": "2026-12-21T12:12:55Z",
   "leagueId": "wkbl",
   "a": "wkbl-hana",
   "b": "wkbl-shinhan",
@@ -3957,7 +3957,7 @@
  },
  {
   "id": "6UbiOg5bCWQ",
-  "published": "2026-12-20T09:28:30+00:00",
+  "published": "2026-12-20T09:28:30Z",
   "leagueId": "wkbl",
   "a": "wkbl-woori",
   "b": "wkbl-samsung",
@@ -3970,7 +3970,7 @@
  },
  {
   "id": "y4OZoCILJLw",
-  "published": "2026-12-20T05:00:11+00:00",
+  "published": "2026-12-20T05:00:11Z",
   "leagueId": "seriea",
   "a": "seriea:AC 밀란",
   "b": "seriea:코모",
@@ -4256,7 +4256,7 @@
  },
  {
   "id": "84tEaiKBWRk",
-  "published": "2026-12-25T09:20:52+00:00",
+  "published": "2026-12-25T09:20:52Z",
   "leagueId": "wkbl",
   "a": "wkbl-samsung",
   "b": "wkbl-shinhan",
@@ -4448,7 +4448,7 @@
  },
  {
   "id": "Ig0Y7sZOQa0",
-  "published": "2026-12-26T07:18:06+00:00",
+  "published": "2026-12-26T07:18:06Z",
   "leagueId": "wkbl",
   "a": "wkbl-kb",
   "b": "wkbl-hana",
@@ -4461,7 +4461,7 @@
  },
  {
   "id": "IanE0PG4Res",
-  "published": "2026-12-26T09:11:54+00:00",
+  "published": "2026-12-26T09:11:54Z",
   "leagueId": "wkbl",
   "a": "wkbl-bnk",
   "b": "wkbl-woori",
@@ -4678,7 +4678,7 @@
  },
  {
   "id": "J9Zj-_3YHW4",
-  "published": "2026-12-27T09:14:24+00:00",
+  "published": "2026-12-27T09:14:24Z",
   "leagueId": "wkbl",
   "a": "wkbl-kb",
   "b": "wkbl-shinhan",
@@ -4951,7 +4951,7 @@
  },
  {
   "id": "BlBjNKN0hpk",
-  "published": "2026-12-28T12:21:10+00:00",
+  "published": "2026-12-28T12:21:10Z",
   "leagueId": "wkbl",
   "a": "wkbl-hana",
   "b": "wkbl-samsung",
@@ -4977,7 +4977,7 @@
  },
  {
   "id": "FBU8gL_wagc",
-  "published": "2026-12-29T03:17:54+00:00",
+  "published": "2026-12-29T03:17:54Z",
   "leagueId": "nba",
   "a": "nba-nop",
   "b": "nba-tor",
@@ -4991,7 +4991,7 @@
  },
  {
   "id": "OQNqbLw-ufE",
-  "published": "2026-12-29T03:57:24+00:00",
+  "published": "2026-12-29T03:57:24Z",
   "leagueId": "nba",
   "a": "nba-cle",
   "b": "nba-bos",
@@ -5005,7 +5005,7 @@
  },
  {
   "id": "jdubmMyv2v4",
-  "published": "2026-12-29T04:51:31+00:00",
+  "published": "2026-12-29T04:51:31Z",
   "leagueId": "nba",
   "a": "nba-gsw",
   "b": "nba-phx",

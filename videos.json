@@ -5030,5 +5030,19 @@
   "dateStr": "2026/12/28",
   "quality": 1,
   "emb": false
+ },
+ {
+  "id": "ZFcFWPrkXK4",
+  "published": "2026-12-29T06:54:38+00:00",
+  "leagueId": "nba",
+  "a": "nba-gsw",
+  "b": "nba-phx",
+  "unit": "single",
+  "n": null,
+  "stage": "",
+  "event": "NBA",
+  "dateStr": "2026/12/28",
+  "quality": 2,
+  "emb": false
  }
 ]

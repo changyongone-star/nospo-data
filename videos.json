@@ -4992,5 +4992,18 @@
   "event": "여자프로농구",
   "dateStr": "12/30",
   "emb": true
+ },
+ {
+  "id": "fxS50SfjTGw",
+  "published": "2026-12-30T18:00:01+00:00",
+  "leagueId": "kbl",
+  "a": "kbl-mobis",
+  "b": "kbl-kogas",
+  "unit": "single",
+  "n": null,
+  "stage": "",
+  "event": "2026-27 KCC 프로농구",
+  "dateStr": "12/30",
+  "emb": true
  }
 ]

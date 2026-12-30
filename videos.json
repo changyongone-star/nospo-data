@@ -5018,5 +5018,18 @@
   "event": "프리미어리그",
   "quality": 1,
   "emb": true
+ },
+ {
+  "id": "wlOLPLevNZw",
+  "published": "2026-12-30T22:35:26+00:00",
+  "leagueId": "epl",
+  "a": "epl:맨유",
+  "b": "epl:선덜랜드",
+  "unit": "single",
+  "n": null,
+  "stage": "18R",
+  "event": "프리미어리그",
+  "quality": 1,
+  "emb": true
  }
 ]

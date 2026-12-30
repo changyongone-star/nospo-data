@@ -32,6 +32,22 @@
   ]
  },
  {
+  "matchId": "m-a6fdcd9e18",
+  "leagueId": "wkbl",
+  "date": "2026-12-30",
+  "league": "WKBL",
+  "teamA": "wkbl-bnk",
+  "teamB": "wkbl-shinhan",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "CX6LJ4sf1dQ"
+   }
+  ]
+ },
+ {
   "matchId": "m-597fc85cef",
   "leagueId": "kbl",
   "date": "2026-12-29",

@@ -5031,5 +5031,18 @@
   "event": "프리미어리그",
   "quality": 1,
   "emb": true
+ },
+ {
+  "id": "MumnwWvtIho",
+  "published": "2026-12-30T23:25:12+00:00",
+  "leagueId": "epl",
+  "a": "epl:입스위치",
+  "b": "epl:첼시",
+  "unit": "single",
+  "n": null,
+  "stage": "18R",
+  "event": "프리미어리그",
+  "quality": 1,
+  "emb": true
  }
 ]

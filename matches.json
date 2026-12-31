@@ -48,6 +48,22 @@
   ]
  },
  {
+  "matchId": "m-84117c778b",
+  "leagueId": "epl",
+  "date": "2026-12-31",
+  "league": "프리미어리그 18R",
+  "teamA": "epl:리버풀",
+  "teamB": "epl:아스톤 빌라",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "d7c0plimWjY"
+   }
+  ]
+ },
+ {
   "matchId": "m-39f0c77c7a",
   "leagueId": "epl",
   "date": "2026-12-30",

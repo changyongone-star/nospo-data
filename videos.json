@@ -4922,7 +4922,7 @@
  },
  {
   "id": "MumnwWvtIho",
-  "published": "2026-12-30T23:25:12Z",
+  "published": "2026-12-30T23:25:12+00:00",
   "leagueId": "epl",
   "a": "epl:입스위치",
   "b": "epl:첼시",
@@ -4935,7 +4935,7 @@
  },
  {
   "id": "d7c0plimWjY",
-  "published": "2026-12-31T00:10:08Z",
+  "published": "2026-12-31T00:10:08+00:00",
   "leagueId": "epl",
   "a": "epl:아스톤 빌라",
   "b": "epl:리버풀",
@@ -4948,7 +4948,7 @@
  },
  {
   "id": "azkvUkoa2Kw",
-  "published": "2026-12-31T02:44:59Z",
+  "published": "2026-12-31T02:44:59+00:00",
   "leagueId": "nba",
   "a": "nba-nop",
   "b": "nba-det",
@@ -4962,7 +4962,7 @@
  },
  {
   "id": "gemiy0LiVR0",
-  "published": "2026-12-31T03:26:44Z",
+  "published": "2026-12-31T03:26:44+00:00",
   "leagueId": "nba",
   "a": "nba-was",
   "b": "nba-tor",
@@ -4976,7 +4976,7 @@
  },
  {
   "id": "taagTe4a6og",
-  "published": "2026-12-31T03:44:17Z",
+  "published": "2026-12-31T03:44:17+00:00",
   "leagueId": "nba",
   "a": "nba-bos",
   "b": "nba-chi",
@@ -4990,10 +4990,24 @@
  },
  {
   "id": "rzyzZ4ZIfd4",
-  "published": "2026-12-31T05:06:16Z",
+  "published": "2026-12-31T05:06:16+00:00",
   "leagueId": "nba",
   "a": "nba-phi",
   "b": "nba-phx",
+  "unit": "single",
+  "n": null,
+  "stage": "",
+  "event": "NBA",
+  "dateStr": "2026/12/30",
+  "quality": 1,
+  "emb": false
+ },
+ {
+  "id": "FEWicRHzk0g",
+  "published": "2026-12-31T05:13:14+00:00",
+  "leagueId": "nba",
+  "a": "nba-nyk",
+  "b": "nba-uta",
   "unit": "single",
   "n": null,
   "stage": "",

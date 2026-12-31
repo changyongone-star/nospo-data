@@ -3561,7 +3561,7 @@
  },
  {
   "id": "wDBA_yOQdFE",
-  "published": "2026-12-23T12:11:07+00:00",
+  "published": "2026-12-23T12:11:07Z",
   "leagueId": "wkbl",
   "a": "wkbl-kb",
   "b": "wkbl-bnk",
@@ -3574,7 +3574,7 @@
  },
  {
   "id": "9_oxPp3BWUI",
-  "published": "2026-12-21T12:12:55+00:00",
+  "published": "2026-12-21T12:12:55Z",
   "leagueId": "wkbl",
   "a": "wkbl-hana",
   "b": "wkbl-shinhan",
@@ -3886,7 +3886,7 @@
  },
  {
   "id": "84tEaiKBWRk",
-  "published": "2026-12-25T09:20:52+00:00",
+  "published": "2026-12-25T09:20:52Z",
   "leagueId": "wkbl",
   "a": "wkbl-samsung",
   "b": "wkbl-shinhan",
@@ -4078,7 +4078,7 @@
  },
  {
   "id": "Ig0Y7sZOQa0",
-  "published": "2026-12-26T07:18:06+00:00",
+  "published": "2026-12-26T07:18:06Z",
   "leagueId": "wkbl",
   "a": "wkbl-kb",
   "b": "wkbl-hana",
@@ -4091,7 +4091,7 @@
  },
  {
   "id": "IanE0PG4Res",
-  "published": "2026-12-26T09:11:54+00:00",
+  "published": "2026-12-26T09:11:54Z",
   "leagueId": "wkbl",
   "a": "wkbl-bnk",
   "b": "wkbl-woori",
@@ -4308,7 +4308,7 @@
  },
  {
   "id": "J9Zj-_3YHW4",
-  "published": "2026-12-27T09:14:24+00:00",
+  "published": "2026-12-27T09:14:24Z",
   "leagueId": "wkbl",
   "a": "wkbl-kb",
   "b": "wkbl-shinhan",
@@ -4581,7 +4581,7 @@
  },
  {
   "id": "BlBjNKN0hpk",
-  "published": "2026-12-28T12:21:10+00:00",
+  "published": "2026-12-28T12:21:10Z",
   "leagueId": "wkbl",
   "a": "wkbl-hana",
   "b": "wkbl-samsung",
@@ -4870,7 +4870,7 @@
  },
  {
   "id": "CX6LJ4sf1dQ",
-  "published": "2026-12-30T12:26:54+00:00",
+  "published": "2026-12-30T12:26:54Z",
   "leagueId": "wkbl",
   "a": "wkbl-bnk",
   "b": "wkbl-shinhan",
@@ -4922,7 +4922,7 @@
  },
  {
   "id": "MumnwWvtIho",
-  "published": "2026-12-30T23:25:12+00:00",
+  "published": "2026-12-30T23:25:12Z",
   "leagueId": "epl",
   "a": "epl:입스위치",
   "b": "epl:첼시",
@@ -4935,7 +4935,7 @@
  },
  {
   "id": "d7c0plimWjY",
-  "published": "2026-12-31T00:10:08+00:00",
+  "published": "2026-12-31T00:10:08Z",
   "leagueId": "epl",
   "a": "epl:아스톤 빌라",
   "b": "epl:리버풀",

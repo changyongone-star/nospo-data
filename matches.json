@@ -80,6 +80,22 @@
   ]
  },
  {
+  "matchId": "m-2fb04a635c",
+  "leagueId": "kbl",
+  "date": "2026-12-31",
+  "league": "KBL",
+  "teamA": "kbl-kgc",
+  "teamB": "kbl-samsung",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "pU1NbRXoF7c"
+   }
+  ]
+ },
+ {
   "matchId": "m-39f0c77c7a",
   "leagueId": "epl",
   "date": "2026-12-30",

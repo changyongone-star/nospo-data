@@ -1,18 +1,5 @@
 [
  {
-  "id": "pJLTHSKD0mQ",
-  "published": "2026-12-02T22:30:12Z",
-  "leagueId": "epl",
-  "a": "epl:맨시티",
-  "b": "epl:리즈",
-  "unit": "single",
-  "n": null,
-  "stage": "13R",
-  "event": "프리미어리그",
-  "quality": 1,
-  "emb": true
- },
- {
   "id": "RApOpofNMIg",
   "published": "2026-12-02T23:09:43Z",
   "leagueId": "epl",

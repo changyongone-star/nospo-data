@@ -5139,5 +5139,19 @@
   "dateStr": "2026/12/31",
   "quality": 1,
   "emb": false
+ },
+ {
+  "id": "HAVCUI_CBn8",
+  "published": "2027-01-01T01:48:20+00:00",
+  "leagueId": "nba",
+  "a": "nba-bkn",
+  "b": "nba-sac",
+  "unit": "single",
+  "n": null,
+  "stage": "",
+  "event": "NBA",
+  "dateStr": "2026/12/31",
+  "quality": 1,
+  "emb": false
  }
 ]

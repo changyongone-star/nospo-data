@@ -5083,5 +5083,18 @@
   "dateStr": "2026/12/31",
   "quality": 1,
   "emb": false
+ },
+ {
+  "id": "SlaC44ywgEg",
+  "published": "2027-01-01T09:09:50+00:00",
+  "leagueId": "wkbl",
+  "a": "wkbl-woori",
+  "b": "wkbl-kb",
+  "unit": "single",
+  "n": null,
+  "stage": "",
+  "event": "여자프로농구",
+  "dateStr": "01/01",
+  "emb": true
  }
 ]

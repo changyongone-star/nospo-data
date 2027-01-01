@@ -1,5 +1,5 @@
 {
- "checkedAt": "2027-01-01T04:58:12.259Z",
+ "checkedAt": "2027-01-01T06:19:57.433Z",
  "matches": 249,
  "latestByLeague": {
   "epl": "2026-12-31",
@@ -20,7 +20,7 @@
    "apiAdded": 0
   },
   "TVING SPORTS": {
-   "parsed": 14,
+   "parsed": 47,
    "apiParsed": 47,
    "apiAdded": 0
   },
@@ -35,7 +35,7 @@
    "apiAdded": 0
   },
   "SPOTV": {
-   "parsed": 24,
+   "parsed": 8,
    "apiParsed": 24,
    "apiAdded": 0
   }

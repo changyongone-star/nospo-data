@@ -1,5 +1,5 @@
 {
- "checkedAt": "2027-01-01T21:14:35.979Z",
+ "checkedAt": "2027-01-01T22:36:01.553Z",
  "matches": 252,
  "latestByLeague": {
   "wkbl": "2027-01-01",
@@ -30,8 +30,8 @@
    "apiAdded": 0
   },
   "NBA": {
-   "parsed": 6,
-   "apiParsed": 24,
+   "parsed": 5,
+   "apiParsed": 23,
    "apiAdded": 0
   },
   "SPOTV": {

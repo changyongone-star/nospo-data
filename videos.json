@@ -1,19 +1,5 @@
 [
  {
-  "id": "ZGDjOJXQ2Zg",
-  "published": "2026-12-02T06:52:55Z",
-  "leagueId": "nba",
-  "a": "nba-min",
-  "b": "nba-por",
-  "unit": "single",
-  "n": null,
-  "stage": "",
-  "event": "NBA",
-  "dateStr": "2026/12/1",
-  "quality": 1,
-  "emb": false
- },
- {
   "id": "WrOfbmsR7WM",
   "published": "2026-12-02T22:17:39Z",
   "leagueId": "laliga",

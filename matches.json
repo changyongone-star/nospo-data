@@ -32,6 +32,22 @@
   ]
  },
  {
+  "matchId": "m-5810e30828",
+  "leagueId": "kbl",
+  "date": "2027-01-01",
+  "league": "KBL",
+  "teamA": "kbl-mobis",
+  "teamB": "kbl-sk",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "NifvKyD5zw0"
+   }
+  ]
+ },
+ {
   "matchId": "m-e804c2d5f2",
   "leagueId": "epl",
   "date": "2026-12-31",

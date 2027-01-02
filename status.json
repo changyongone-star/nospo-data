@@ -1,5 +1,5 @@
 {
- "checkedAt": "2027-01-02T05:23:48.044Z",
+ "checkedAt": "2027-01-02T06:45:34.503Z",
  "matches": 252,
  "latestByLeague": {
   "wkbl": "2027-01-01",
@@ -15,12 +15,12 @@
  },
  "sources": {
   "LCK": {
-   "parsed": 7,
+   "parsed": 28,
    "apiParsed": 28,
-   "apiAdded": 21
+   "apiAdded": 0
   },
   "TVING SPORTS": {
-   "parsed": 12,
+   "parsed": 47,
    "apiParsed": 47,
    "apiAdded": 0
   },
@@ -30,7 +30,7 @@
    "apiAdded": 0
   },
   "NBA": {
-   "parsed": 4,
+   "parsed": 6,
    "apiParsed": 25,
    "apiAdded": 0
   },

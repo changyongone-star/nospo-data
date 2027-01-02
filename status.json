@@ -1,5 +1,5 @@
 {
- "checkedAt": "2027-01-02T04:02:07.120Z",
+ "checkedAt": "2027-01-02T05:23:48.044Z",
  "matches": 252,
  "latestByLeague": {
   "wkbl": "2027-01-01",
@@ -20,7 +20,7 @@
    "apiAdded": 21
   },
   "TVING SPORTS": {
-   "parsed": 47,
+   "parsed": 12,
    "apiParsed": 47,
    "apiAdded": 0
   },
@@ -31,11 +31,11 @@
   },
   "NBA": {
    "parsed": 4,
-   "apiParsed": 24,
+   "apiParsed": 25,
    "apiAdded": 0
   },
   "SPOTV": {
-   "parsed": 9,
+   "parsed": 24,
    "apiParsed": 24,
    "apiAdded": 0
   }

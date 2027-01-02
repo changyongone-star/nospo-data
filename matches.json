@@ -32,6 +32,38 @@
   ]
  },
  {
+  "matchId": "m-8a599342f8",
+  "leagueId": "kbl",
+  "date": "2027-01-02",
+  "league": "KBL",
+  "teamA": "kbl-kogas",
+  "teamB": "kbl-kt",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "TC6hwktrzpE"
+   }
+  ]
+ },
+ {
+  "matchId": "m-886772120f",
+  "leagueId": "kbl",
+  "date": "2027-01-02",
+  "league": "KBL",
+  "teamA": "kbl-kcc",
+  "teamB": "kbl-sono",
+  "bestOf": 1,
+  "ready": true,
+  "sets": [
+   {
+    "setNo": 1,
+    "videoId": "AHIYwxPMgaQ"
+   }
+  ]
+ },
+ {
   "matchId": "m-f8136a515c",
   "leagueId": "wkbl",
   "date": "2027-01-01",

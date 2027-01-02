@@ -3859,7 +3859,7 @@
  },
  {
   "id": "H_AbYWz4kP4",
-  "published": "2026-12-26T13:00:33Z",
+  "published": "2026-12-26T13:00:33+00:00",
   "leagueId": "kbl",
   "a": "kbl-db",
   "b": "kbl-kgc",
@@ -3872,7 +3872,7 @@
  },
  {
   "id": "blWxguPFBzM",
-  "published": "2026-12-26T15:30:38Z",
+  "published": "2026-12-26T15:30:38+00:00",
   "leagueId": "kbl",
   "a": "kbl-kt",
   "b": "kbl-kcc",
@@ -4076,7 +4076,7 @@
  },
  {
   "id": "6Y4obCW8AVo",
-  "published": "2026-12-27T13:00:33Z",
+  "published": "2026-12-27T13:00:33+00:00",
   "leagueId": "kbl",
   "a": "kbl-sk",
   "b": "kbl-mobis",
@@ -4089,7 +4089,7 @@
  },
  {
   "id": "ir4froBzbsM",
-  "published": "2026-12-27T13:00:06Z",
+  "published": "2026-12-27T13:00:06+00:00",
   "leagueId": "kbl",
   "a": "kbl-kogas",
   "b": "kbl-samsung",
@@ -4102,7 +4102,7 @@
  },
  {
   "id": "bSCDQwos_QY",
-  "published": "2026-12-27T15:30:38Z",
+  "published": "2026-12-27T15:30:38+00:00",
   "leagueId": "kbl",
   "a": "kbl-lg",
   "b": "kbl-sono",
@@ -4349,7 +4349,7 @@
  },
  {
   "id": "bPcTPhg4Jig",
-  "published": "2026-12-28T18:00:39Z",
+  "published": "2026-12-28T18:00:39+00:00",
   "leagueId": "kbl",
   "a": "kbl-db",
   "b": "kbl-kt",
@@ -4432,7 +4432,7 @@
  },
  {
   "id": "Q6ctahe-4Ww",
-  "published": "2026-12-29T18:00:22Z",
+  "published": "2026-12-29T18:00:22+00:00",
   "leagueId": "kbl",
   "a": "kbl-kgc",
   "b": "kbl-lg",
@@ -4638,7 +4638,7 @@
  },
  {
   "id": "fxS50SfjTGw",
-  "published": "2026-12-30T18:00:01Z",
+  "published": "2026-12-30T18:00:01+00:00",
   "leagueId": "kbl",
   "a": "kbl-mobis",
   "b": "kbl-kogas",
@@ -4815,7 +4815,7 @@
  },
  {
   "id": "pInM0c_Blig",
-  "published": "2026-12-31T18:00:33Z",
+  "published": "2026-12-31T18:00:33+00:00",
   "leagueId": "kbl",
   "a": "kbl-kt",
   "b": "kbl-sono",
@@ -4828,7 +4828,7 @@
  },
  {
   "id": "pU1NbRXoF7c",
-  "published": "2026-12-31T20:30:05Z",
+  "published": "2026-12-31T20:30:05+00:00",
   "leagueId": "kbl",
   "a": "kbl-kgc",
   "b": "kbl-samsung",
@@ -4994,7 +4994,7 @@
  },
  {
   "id": "EfZ3lImAkgg",
-  "published": "2027-01-01T13:00:24Z",
+  "published": "2027-01-01T13:00:24+00:00",
   "leagueId": "kbl",
   "a": "kbl-db",
   "b": "kbl-lg",
@@ -5007,7 +5007,7 @@
  },
  {
   "id": "NifvKyD5zw0",
-  "published": "2027-01-01T15:30:08Z",
+  "published": "2027-01-01T15:30:08+00:00",
   "leagueId": "kbl",
   "a": "kbl-mobis",
   "b": "kbl-sk",

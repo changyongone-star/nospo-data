@@ -1,9 +1,9 @@
 {
- "checkedAt": "2027-01-02T12:11:01.339Z",
- "matches": 254,
+ "checkedAt": "2027-01-02T13:32:17.386Z",
+ "matches": 256,
  "latestByLeague": {
   "wkbl": "2027-01-02",
-  "kbl": "2027-01-01",
+  "kbl": "2027-01-02",
   "epl": "2026-12-31",
   "laliga": "2026-12-21",
   "seriea": "2026-12-20",
@@ -21,7 +21,7 @@
   },
   "TVING SPORTS": {
    "parsed": 15,
-   "apiParsed": 47,
+   "apiParsed": 48,
    "apiAdded": 0
   },
   "쿠팡플레이 스포츠": {

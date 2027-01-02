@@ -1,19 +1,5 @@
 [
  {
-  "id": "-6JmRL72m9w",
-  "published": "2026-12-03T02:32:16Z",
-  "leagueId": "nba",
-  "a": "nba-den",
-  "b": "nba-phi",
-  "unit": "single",
-  "n": null,
-  "stage": "",
-  "event": "NBA",
-  "dateStr": "2026/12/2",
-  "quality": 1,
-  "emb": false
- },
- {
   "id": "BxCERFHfj1k",
   "published": "2026-12-03T03:11:53Z",
   "leagueId": "nba",

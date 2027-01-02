@@ -1,19 +1,5 @@
 [
  {
-  "id": "AySYQC5rUdE",
-  "published": "2026-12-03T04:14:47Z",
-  "leagueId": "nba",
-  "a": "nba-orl",
-  "b": "nba-dal",
-  "unit": "single",
-  "n": null,
-  "stage": "",
-  "event": "NBA",
-  "dateStr": "2026/12/2",
-  "quality": 1,
-  "emb": false
- },
- {
   "id": "QbX3NjG2auE",
   "published": "2026-12-03T04:42:57Z",
   "leagueId": "nba",
@@ -3244,7 +3230,7 @@
  },
  {
   "id": "6UbiOg5bCWQ",
-  "published": "2026-12-20T09:28:30Z",
+  "published": "2026-12-20T09:28:30+00:00",
   "leagueId": "wkbl",
   "a": "wkbl-woori",
   "b": "wkbl-samsung",
@@ -4855,7 +4841,7 @@
  },
  {
   "id": "418jPa-v7Cg",
-  "published": "2027-01-01T05:01:14Z",
+  "published": "2027-01-01T05:01:14+00:00",
   "leagueId": "nba",
   "a": "nba-mia",
   "b": "nba-okc",
@@ -4869,7 +4855,7 @@
  },
  {
   "id": "qIK1OXaz9Kw",
-  "published": "2027-01-01T04:59:28Z",
+  "published": "2027-01-01T04:59:28+00:00",
   "leagueId": "nba",
   "a": "nba-nyk",
   "b": "nba-phx",
@@ -4922,7 +4908,7 @@
  },
  {
   "id": "JXFEXD3R8-M",
-  "published": "2027-01-02T00:44:54Z",
+  "published": "2027-01-02T00:44:54+00:00",
   "leagueId": "nba",
   "a": "nba-sas",
   "b": "nba-was",
@@ -4936,7 +4922,7 @@
  },
  {
   "id": "UqLUqdkWj9c",
-  "published": "2027-01-02T03:17:07Z",
+  "published": "2027-01-02T03:17:07+00:00",
   "leagueId": "nba",
   "a": "nba-lac",
   "b": "nba-tor",
@@ -4950,7 +4936,7 @@
  },
  {
   "id": "n4ATz6njdwI",
-  "published": "2027-01-02T03:26:04Z",
+  "published": "2027-01-02T03:26:04+00:00",
   "leagueId": "nba",
   "a": "nba-orl",
   "b": "nba-det",
@@ -4964,7 +4950,7 @@
  },
  {
   "id": "-1zQTCTua4U",
-  "published": "2027-01-02T03:42:11Z",
+  "published": "2027-01-02T03:42:11+00:00",
   "leagueId": "nba",
   "a": "nba-phi",
   "b": "nba-mil",
